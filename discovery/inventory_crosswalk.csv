@@ -1,0 +1,271 @@
+inventory,row,listed_name,cited_route,catalog_ids,disposition,review_note
+Khan 2021,1,ACRIMA,https://figshare.com/s/c2d31f850af14c5b5232,acrima,cataloged,
+Khan 2021,2,Dataset for AO-SLO cone photoreceptor automatic segmentation and analysis; 2013 Chiu,http://people.duke.edu/~sf59/software.html,chiu_aoslo_cones,cataloged,
+Khan 2021,3,Asia Pacific Tele-Ophthalmology Society,https://www.kaggle.com/c/aptos2019-blindness-detection/data,aptos2019,cataloged,
+Khan 2021,4,Arteriovenous Nicking,https://people.eng.unimelb.edu.au/thivun/projects/AV_nicking_quantification/,av_nicking,cataloged,
+Khan 2021,5,BioMediTech,https://figshare.com/s/d6fb591f1beb4f8efa6f,,unresolved,A stable provider record for the phase-contrast image set is unresolved.
+Khan 2021,6,CASIA Iris Ageing*,http://biometrics.idealtest.org/findTotalDbByMode.do?mode=Iris,,unresolved,Distinct aging cohort. The historical link points to a general iris directory.
+Khan 2021,7,CASIA Iris Image Version 4,http://biometrics.idealtest.org/findTotalDbByMode.do?mode=Iris,casia_iris_v4,cataloged,
+Khan 2021,8,CASIA Iris Mobile,http://biometrics.idealtest.org/findTotalDbByMode.do?mode=Iris,,unresolved,Distinct mobile cohort. The historical link points to a general iris directory.
+Khan 2021,9,Retina,https://www.kaggle.com/jr2ngb/cataractdataset,cataract,cataloged,
+Khan 2021,10,Cataract-101,https://doi.org/10.5281/zenodo.1220951,cataract_101,cataloged,
+Khan 2021,11,Child Heart Health Study in England,https://blogs.kingston.ac.uk/retinal/chasedb1/,chase_db1,cataloged,
+Khan 2021,12,2014 Srinivasan,http://people.duke.edu/~sf59/software.html,oct_cirrus,cataloged,
+Khan 2021,13,Contact Lens Anterior Segment-Optical Coherence Tomography Understanding Dataset,http://www.varpa.es/research/ophtalmology.html#cloud,cloud_contact_oct,cataloged,
+Khan 2021,14,Cone Detection,https://github.com/DavidCunefare/CNN-Cone-Detection,cunefare_cone_detection,cataloged,
+Khan 2021,15,Rotterdam Ophthalmic Data Repository Cornea,http://www.rodrep.com/data-sets.html,,unresolved,The historic Rotterdam download could not be verified.
+Khan 2021,16,Corneal Endothelial Cell,https://github.com/daboe01/SREP-18-33533B,corneal_endothelium_daniel_2019,cataloged,
+Khan 2021,17,Corneal Heidelberg OCT,https://sites.google.com/site/hosseinrabbanikhorasgani/datasets-1/corneal-oct,mui_corneal_oct,cataloged,
+Khan 2021,18,Corneal 3D Reconstruction,http://bioimlab.dei.unipd.it/Data%20Sets.htm,padova_corneal_3d,cataloged,
+Khan 2021,19,Corneal Nerve,http://bioimlab.dei.unipd.it/Data%20Sets.htm,padova_corneal_nerve,cataloged,
+Khan 2021,20,Corneal Nerve Tortuosity,http://bioimlab.dei.unipd.it/Data%20Sets.htm,padova_tortuosity,cataloged,
+Khan 2021,21,Retinal Fundus and OCT,https://sites.google.com/site/hosseinrabbanikhorasgani/datasets-1/vessel-reg-oct-fundus,mui_fundus_oct_registration,cataloged,
+Khan 2021,22,2013 Fang,http://people.duke.edu/~sf59/software.html,fang_sbsdi_oct,cataloged,
+Khan 2021,23,2012 Fang,http://people.duke.edu/~sf59/software.html,fang_msbtd_oct,cataloged,
+Khan 2021,24,Digital Extraction from Retinal Images of Veins and Arteries,https://medicine.uiowa.edu/eye/abramoff/,,unresolved,The cited Iowa faculty page does not identify a current archive for this release.
+Khan 2021,25,Standard Diabetic Retinopathy Database Calibration Level 0,http://www.it.lut.fi/project/imageret/diaretdb0/,diaretdb0,cataloged,
+Khan 2021,26,Standard Diabetic Retinopathy Database Calibration Level 1,http://www.it.lut.fi/project/imageret/diaretdbl/index.html,diaretdb1,cataloged,
+Khan 2021,27,"Diabetic Retinopathy, Hypertension, Age-related Macular Degeneration and Glaucoma Images",https://personalpages.manchester.ac.uk/staff/niall.p.mcloughlin/,dr_hagis,cataloged,
+Khan 2021,28,DR1,https://figshare.com/articles/Advancing_Bag_of_Visual_Words_Representations_for_Lesion_Classification_in_Retinal_Images/953671/2,dr1_unifesp,cataloged,
+Khan 2021,29,DR2,https://figshare.com/articles/Advancing_Bag_of_Visual_Words_Representations_for_Lesion_Classification_in_Retinal_Images/953671/3,dr2_unifesp,cataloged,
+Khan 2021,30,Diabetic Retinopathy Image Database,http://isbb.ktu.edu.tr/multimedia/drimdb/,drimdb,cataloged,
+Khan 2021,31,Digital Retinal Images for Optic Nerve Segmentation,http://www.ia.uned.es/~ejcarmona/DRIONS-DB.html,drions_db,cataloged,
+Khan 2021,32,Drishti-GS1,http://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php,drishti_gs,cataloged,
+Khan 2021,33,Digital Retinal Images for Vessel Extraction,https://www.isi.uu.nl/Research/Databases/DRIVE/,drive,cataloged,
+Khan 2021,34,Duke OCT,http://people.duke.edu/~sf59/RPEDC_Ophth_2013_dataset.htm,duke_rpedc,cataloged,
+Khan 2021,35,Glaucoma Fundus,https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.791/DVN/1YRRAC,harvard_glaucoma,cataloged,
+Khan 2021,36,E-ophtha,http://www.adcis.net/en/third-party/e-ophtha/,e_ophtha,cataloged,
+Khan 2021,37,Eye Picture Archive Communication System,http://www.eyepacs.com/data-analysis,eyepacs,cataloged,
+Khan 2021,38,2015 Rabbani,http://people.duke.edu/~sf59/software.html,rabbani_fa_leakage,cataloged,
+Khan 2021,39,Fundus Image Registration Dataset,https://www.ics.forth.gr/cvrl/fire/,fire,cataloged,
+Khan 2021,40,Fundus Fluorescein Angiogram and Colour Fundus,https://sites.google.com/site/hosseinrabbanikhorasgani/datasets-5,mui_fa_fundus_dr,cataloged,
+Khan 2021,41,Fundus Fluorescein Angiogram,https://sites.google.com/site/hosseinrabbanikhorasgani/datasets-3,mui_fa_dr,cataloged,
+Khan 2021,42,Fundus Images with Exudates,https://sites.google.com/site/hosseinrabbanikhorasgani/datasets-1/fundus-images-with-exudates,mui_exudates,cataloged,
+Khan 2021,43,Hamilton Eye Institute Macular Edema,https://github.com/lgiancaUTH/HEI-MED,hei_med,cataloged,
+Khan 2021,44,High-Resolution Fundus Quality Assessment,https://www5.cs.fau.de/research/data/fundus-images/,hrf_quality,cataloged,
+Khan 2021,45,High-Resolution Fundus Segmentation,https://www5.cs.fau.de/research/data/fundus-images/,hrf,cataloged,
+Khan 2021,46,iChallenge age related macular degeneration,http://ai.baidu.com/broad/introduction,ichallenge_amd,cataloged,
+Khan 2021,47,iChallenge Pathological Myopia,https://ichallenges.grand-challenge.org/iChallenge-AMD/,palm,cataloged,
+Khan 2021,48,Indian Diabetic Retinopathy Image Dataset,https://idrid.grand-challenge.org/Rules/,idrid,cataloged,
+Khan 2021,49,Iowa Normative Set for Processing Images of the Retina— Arteriovenous ratio,https://medicine.uiowa.edu/eye/inspire-datasets,inspire_avr,cataloged,
+Khan 2021,50,Iowa Normative Set for Processing Images of the Retina—Stereo,https://medicine.uiowa.edu/eye/inspire-datasets,inspire_stereo,cataloged,
+Khan 2021,51,IOSTAR Retinal Vessel,http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset,,unresolved,IOSTAR. The original RetinaCheck host could not be verified.
+Khan 2021,52,Jichi DR,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179790#sec006,jichi,cataloged,
+Khan 2021,53,Joint Shantou International Eye Centre,https://www.kaggle.com/linchundan/fundusimage1000,jsiec,cataloged,
+Khan 2021,54,Kermany/Guangzhou,https://data.mendeley.com/datasets/rscbjbr9sj/3,kermany_oct,cataloged,
+Khan 2021,55,Large-scale Attention-based Glaucoma,https://github.com/smilell/AG-CNN,lag,cataloged,
+Khan 2021,56,Rotterdam Ophthalmic Data Repository DR,http://www.rodrep.com/data-sets.html,,unresolved,The historic Rotterdam longitudinal DR download could not be verified.
+Khan 2021,57,Messidor-2f,http://www.adcis.net/en/third-party/messidor2/,messidor2,cataloged,
+Khan 2021,58,Miles Iris,https://drive.google.com/drive/folders/OB5OBp4zckpLnYkpBcWlubCOtcTA,,unresolved,The Google Drive share identifier in the review is unresolved.
+Khan 2021,59,MRL Eye,http://mrl.cs.vsb.cz/eyedataset,mrl_eye,cataloged,
+Khan 2021,60,Noor Hospital,https://drive.google.com/file/d/1iSiFfD5LpLASrFUZu13uMFSRcFEjvbSq/view,rasti_oct,cataloged,
+Khan 2021,61,2015 Chiu,http://people.duke.edu/~sf59/software.html,duke_chiu_boe,cataloged,
+Khan 2021,62,Healthy OCT and Fundus,https://sites.google.com/site/hosseinrabbanikhorasgani/datasets-1/oct-fundus-right-left,mui_bilateral_oct_fundus,cataloged,
+Khan 2021,63,OCT Glaucoma Detection,https://zenodo.org/record/1481223#.XrO6Q2gzbIU,maetschke_glaucoma_oct,cataloged,
+Khan 2021,64,OCTAGON,http://www.varpa.es/research/ophtalmology.html,octagon,cataloged,
+Khan 2021,65,Optical Coherence Tomography Retinal Image Analysis 3D,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0133908#secOO2,tian_oct,cataloged,
+Khan 2021,66,Ocular Disease Intelligent Recognition,https://odir2019.grand-challenge.org/Download/,odir2019,cataloged,
+Khan 2021,67,Optic Nerve Head Segmentation Dataset,http://www.aldiri.info/Image%20Datasets/ONHSD.aspx,,unresolved,ONHSD. The historical provider route remains unverified.
+Khan 2021,68,Ophthalmic Slit Lamp,https://plos.figshare.com/articles/Predicting_the_progression_of_ophthalmic_disease_based_on_slit-lamp_images_using_a_deep_temporal_sequence_network/6883823,jiang_slit_sequences,cataloged,
+Khan 2021,69,Canada OCT Retinal Images,https://dataverse.scholarsportal.info/dataverse/OCTID,octid,cataloged,
+Khan 2021,70,Online Retinal Fundus Image Dataset for Glaucoma Analysis and Research—650,https://drive.google.com/drive/folders/1VPCvVsPgrfPNIl932xgU3XC_WFLUsXJR,origa_light,cataloged,
+Khan 2021,71,Project MACulopathy Unveiled by Laminar Analysis,https://link.springer.com/article/104007%2Fs11517-018-1915-z#Sec2,project_macula,cataloged,
+Khan 2021,72,Corneal Nerve Plexus,https://figshare.com/collections/SBP_Mosaic_Dataset/3950197,sbp_mosaic,cataloged,
+Khan 2021,73,RetinaCheck-Microaneurysm,http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset,,unresolved,The review links to the vessel-segmentation page for a separate microaneurysm release.
+Khan 2021,74,RetinaCheck-Scanning Laser Ophthalmoscopy vessel patch,http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset,,unresolved,The review links to the vessel-segmentation page for a separate vessel-patch release.
+Khan 2021,75,RetinaCheck-Scanning Laser Ophthalmoscopy-Microaneurysm,http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset,,unresolved,The review links to the vessel-segmentation page for a separate SLO microaneurysm release.
+Khan 2021,76,Retinal Fundus Glaucoma Challenge,https://ai.baidu.com/broad/download?dataset=gon,refuge_2018,cataloged,
+Khan 2021,77,Retinal Vessel Tortuosity,http://bioimlab.dei.unipd.it/Data%20Sets.htm,,unresolved,RET-TORT. A current distribution of the original fundus images is unresolved.
+Khan 2021,78,Retinal Vessel Image set for Estimation of Widths,http://www.aldiri.info/Image%20Datasets/Review.aspx,,unresolved,REVIEW. The historical provider route remains unverified.
+Khan 2021,79,Retinal fundus Images for Glaucoma Analysis,https://deepblue.lib.umich.edu/data/concern/data_sets/3b591905z?locale=en,riga,cataloged,
+Khan 2021,80,RIM-ONE Version 2,http://medimrg.webs.ull.es/,rim_one_r2,cataloged,
+Khan 2021,81,RIM-ONE Version 3,http://medimrg.webs.ull.es/,rim_one_r3,cataloged,
+Khan 2021,82,Retina Online Challenge,http://webeye.ophth.uiowa.edu/ROC/,roc,cataloged,
+Khan 2021,83,Retinal Optical Coherence Tomography Classification Challenge,https://rocc.grand-challenge.org/Participation/,rocc,cataloged,
+Khan 2021,84,Investigative Ophthalmology & Visual Science; 2011 Chiu,http://people.duke.edu/~sf59/software.html,duke_amd_chiu,cataloged,
+Khan 2021,85,Structured Analysis of the Retina,http://cecas.clemson.edu/~ahoover/stare/,stare,cataloged,
+Khan 2021,86,Trachoma,https://doi.org/10.6084/m9.figshare.7551053.v1,trachoma_images,cataloged,
+Khan 2021,87,Tsukazaki Hospital,https://tsukazaki-ai.github.io/optos_dataset/,tsukazaki_uwf,cataloged,
+Khan 2021,88,University of Palackeho and Olomouc Iris,http://www.cbsr.ia.ac.cn:8080/iapr_database.jsp,,unresolved,UPOL iris collection. The cited URL points to a generic historical directory.
+Khan 2021,89,Vampire,https://vampire.computing.dundee.ac.uk/vesselseg.html,,unresolved,VAMPIRE ultra-widefield fluorescein angiography. The historical site remains unverified.
+Khan 2021,90,VARPA images for the computation of the arterio/venular ratio,http://www.varpa.es/research/ophtalmology.html,,unresolved,VICAVR. A current release archive remains unverified.
+Khan 2021,91,VARPA optical dataset,http://www.varpa.es/research/optics.html#databases,,unresolved,Tear-film images. Dataset-level identity and current file route require confirmation.
+Khan 2021,92,WIDE,http://people.duke.edu/~sf59/software.html,wide_av,cataloged,
+Khan 2021,93,William Hoyt,https://novel.utah.edu/Hoyt/,hoyt_collection,cataloged,
+Khan 2021,94,Yangxi,https://zenodo.org/record/3393265#.XazZaOgzbIV,yangxi,cataloged,
+Rozhyna 2024,1,Kermany et al.,https://data.mendeley.com/datasets/rscbjbr9sj/3,kermany_oct,cataloged,
+Rozhyna 2024,2,The retinal OCT images of rare diseases,https://data.mendeley.com/datasets/btv6yrdbmv/1,yoo_rare_oct,cataloged,
+Rozhyna 2024,3,OCTID,https://borealisdata.ca/dataverse/OCTID,octid,cataloged,
+Rozhyna 2024,4,Corneal-OCT Dataset,https://sites.google.com/site/hosseinrabbanikhorasgani/available-datasets/corneal-oct?authuser=0,mui_corneal_oct,cataloged,
+Rozhyna 2024,5,A Composite Retinal Fundus and OCT Dataset,https://data.mendeley.com/datasets/trghs22fpg/1/,hassan_composite_retina,cataloged,
+Rozhyna 2024,6,AROI database,https://ipg.fer.hr/ipg/resources/oct_image_database,aroi,cataloged,
+Rozhyna 2024,7,Labeled Retinal OCT Dataset for Classification,https://data.mendeley.com/datasets/8kt969dhx6/1,nehut,cataloged,
+Rozhyna 2024,8,Duke OCT,https://people.duke.edu/~sf59/RPEDC_Ophth_2013_dataset.htm,duke_rpedc,cataloged,
+Rozhyna 2024,9,Data on OCT and Fundus Images,https://data.mendeley.com/datasets/2rnnz5nz74/1,data_oct_fundus_glaucoma,cataloged,
+Rozhyna 2024,10,Retina OCT Glaucoma dataset,https://zenodo.org/records/7957454,auc23_retina_glaucoma,cataloged,
+Rozhyna 2024,11,OLIVES Dataset,https://zenodo.org/records/7105232,olives,cataloged,
+Rozhyna 2024,12,Duke 2015,https://people.duke.edu/~sf59/Chiu_BOE_2014_dataset.htm,duke_chiu_boe,cataloged,
+Rozhyna 2024,13,2014 Srinivasan,https://people.duke.edu/~sf59/Srinivasan_BOE_2014_dataset.htm,oct_cirrus,cataloged,
+Rozhyna 2024,14,2012 Fang,https://people.duke.edu/~sf59/Fang_BOE_2012.htm,fang_msbtd_oct,cataloged,
+Rozhyna 2024,15,OCT MS and HC data,https://medic.rad.jhmi.edu/index.php?title=OCT_Data,oct_ms_jhu,cataloged,
+Rozhyna 2024,16,OIMHS,https://springernature.figshare.com/articles/dataset/OIMHS_dataset/23508453,oimhs,cataloged,
+Rozhyna 2024,17,Retouch dataset,https://retouch.grand-challenge.org/Home/,retouch,cataloged,
+Rozhyna 2024,18,University of Auckland Dataset,https://doi.org/10.3390/bioengineering10040407,,unresolved,Review gives author contact and no public download. Link is the cited paper.
+Rozhyna 2024,19,Retinal image dataset,https://doi.org/10.1364/BOE.450193,,unresolved,Review gives author contact and no public download. Link is the cited paper.
+Rozhyna 2024,20,THOCT1800,https://github.com/SJD095/OCT-Segmentation,thoct1800,cataloged,
+Rozhyna 2024,21,OCHID: An OCT Choroid Segmentation Dataset,https://imed.nimte.ac.cn/OCHID.html,ochid,cataloged,
+Rozhyna 2024,22,CLOUD dataset,http://www.varpa.es/research/ophtalmology.html,cloud_contact_oct,cataloged,
+Rozhyna 2024,23,OCTDL: Optical Coherence Tomography Dataset for Image-Based Deep Learning Methods,https://data.mendeley.com/datasets/sncdhf53xc/4,octdl,cataloged,
+ESCRS,1,Cataract 101,https://doi.org/10.5281/zenodo.1220951,cataract_101,cataloged,
+ESCRS,2,Rotterdam Ophthalmic Data Repository Cornea,http://www.rodrep.com/data-sets.html,,unresolved,The historic Rotterdam download could not be verified.
+ESCRS,3,Corneal Endothelial Cell,https://github.com/daboe01/SREP-18-33533B,corneal_endothelium_daniel_2019,cataloged,
+ESCRS,4,Corneal Heidelberg OCT,https://sites.google.com/site/hosseinrabbanikhorasgani/datasets-1/corneal-oct,mui_corneal_oct,cataloged,
+ESCRS,5,Corneal 3D Reconstruction,http://bioimlab.dei.unipd.it/Data%20Sets.htm,padova_corneal_3d,cataloged,
+ESCRS,6,Corneal Nerve,http://bioimlab.dei.unipd.it/Data%20Sets.htm,padova_corneal_nerve,cataloged,
+ESCRS,7,Corneal Nerve Tortuosity,http://bioimlab.dei.unipd.it/Data%20Sets.htm,padova_tortuosity,cataloged,
+ESCRS,8,Ophthalmic Slit Lamp,https://plos.figshare.com/articles/Predicting_the_progression_of_ophthalmic_disease_based_on_slit-lamp_images_using_a_deep_temporal_sequence_network/6883823,jiang_slit_sequences,cataloged,
+ESCRS,9,Corneal Nerve Plexus,https://figshare.com/collections/SBP_Mosaic_Dataset/3950197,sbp_mosaic,cataloged,
+ESCRS,10,Trachoma,https://doi.org/10.6084/m9.figshare.7551053.v1,trachoma_images,cataloged,
+IAPR TC4,1,Monozygotic / Non-monozygotic (MZ/NMZ) Iris Dataset,https://cvrl.nd.edu/projects/data/#nd-crosssensor-iris-2013-data-set,nd_mznmz,cataloged,
+IAPR TC4,2,CUVIRIS,https://ieee-dataport.org/documents/cuviris-subset,cuviris,cataloged,
+IAPR TC4,3,ND-NBSI-2025 Dataset,https://cvrl.nd.edu/projects/data/#nd-crosssensor-iris-2013-data-set,nd_nbsi_2025,cataloged,
+IAPR TC4,4,Synthetic Forensic Iris (UND-SFI-2024) Dataset,https://cvrl.nd.edu/projects/data/#synthetic-forensic-iris-und-sfi-2024-dataset,und_sfi_2024,cataloged,
+IAPR TC4,5,Iris Super Resolution Dataset,https://ieee-dataport.org/documents/iris-super-resolution-dataset,iris_super_resolution,cataloged,
+IAPR TC4,6,LivDet-Iris-2023-Part1,https://cvrl.nd.edu/projects/data/#livdet-iris-2023-part1-dataset,livdet_iris_2023,cataloged,
+IAPR TC4,7,SBVPI,https://sclera.fri.uni-lj.si/datasets.html,sbvpi,cataloged,"The SBVPI provider gives 1,858 images. Its 16,717-image release is MOBIUS."
+IAPR TC4,8,I-SOCIAL-DB,https://iebil.di.unimi.it/ISocialDB/index.html#cit,i_social_db,cataloged,
+IAPR TC4,9,UVCLI,https://iab-rubric.org/resources/biometric-datasets/iris,uvcli,cataloged,
+IAPR TC4,10,The Hong Kong Polytechnic University Cross-Spectral Iris Images Database,https://www4.comp.polyu.edu.hk/~csajaykr/polyuiris.htm,polyu_cross_spectral,cataloged,
+IAPR TC4,11,The Hong Kong Polytechnic University Cross-Spectral Iris Images Database,http://www4.comp.polyu.edu.hk/~csajaykr/polyuiris.htm,polyu_cross_spectral,cataloged,IAPR repeats this release.
+IAPR TC4,12,ND-Iris-0405 Dataset,https://cvrl.nd.edu/projects/data/,nd_iris_0405,cataloged,
+IAPR TC4,13,LivDet-Iris 2013 (Warsaw Subset),http://iris2013.livdet.org/overview.php,livdet_warsaw_2013,cataloged,
+IAPR TC4,14,UBIPr,http://iris.di.ubi.pt/ubipr.html,ubipr,cataloged,
+IAPR TC4,15,CASIA-IrisV3,http://biometrics.idealtest.org/db/view/10#/datasetDetail/3,casia_iris_v3,cataloged,
+IAPR TC4,16,CASIA-IrisV4,http://biometrics.idealtest.org/db/view/11#/datasetDetail/4,casia_iris_v4,cataloged,
+IAPR TC4,17,IIT Delhi Iris Database (Version 1.0),https://www4.comp.polyu.edu.hk/~csajaykr/IITD/Database_Iris.htm,iit_delhi_iris,cataloged,
+IAPR TC4,18,UBIRIS v2,http://iris.di.ubi.pt/,ubiris_v2,cataloged,
+IAPR TC4,19,MMU-v1,https://www.kaggle.com/datasets/naureenmohammad/mmu-iris-dataset,mmu_iris_v1,cataloged,
+IAPR TC4,20,ND-Iris-0405,https://cvrl.nd.edu/projects/data/#nd-iris-0405-dataset,nd_iris_0405,cataloged,IAPR repeats this release.
+IAPR TC4,21,UBIRIS v1,http://iris.di.ubi.pt/index_arquivos/Page374.html,ubiris_v1,cataloged,
+IAPR TC4,22,CASIA-IrisV2,http://biometrics.idealtest.org/db/view/9#/datasetDetail/2,casia_iris_v2,cataloged,
+IAPR TC4,23,CASIA-IrisV1,http://biometrics.idealtest.org/db/view/8#/datasetDetail/1,casia_iris_v1,cataloged,
+Krzywicki 2023,1,1000FIWC,https://www.kaggle.com/datasets/linchundan/fundusimage1000,jsiec,cataloged,Provider lists “1000 Fundus images with 39 categories”.
+Krzywicki 2023,2,ACDLTFARIFP,https://data.mendeley.com/datasets/dh2x8v6nf8/1,yoo_fundus_artifacts,cataloged,
+Krzywicki 2023,3,ACRFAODAWDCMFERLRLASMAGD Version 1,https://data.mendeley.com/datasets/trghs22fpg/1,hassan_composite_retina,cataloged,
+Krzywicki 2023,4,ACRFAODAWDCMFERLRLASMAGD Version 2,https://data.mendeley.com/datasets/trghs22fpg/2,hassan_composite_retina,cataloged,
+Krzywicki 2023,5,ACRFAODAWDCMFERLRLASMAGD Version 3,https://data.mendeley.com/datasets/trghs22fpg/3,hassan_composite_retina,cataloged,
+Krzywicki 2023,6,ACRFAODAWDCMFERLRLASMAGD Version 4,https://data.mendeley.com/datasets/trghs22fpg/4,hassan_composite_retina,cataloged,
+Krzywicki 2023,7,ACRIMA,https://figshare.com/s/c2d31f850af14c5b5232,acrima,cataloged,
+Krzywicki 2023,8,APTOS,https://www.kaggle.com/c/aptos2019-blindness-detection/data,aptos2019,cataloged,
+Krzywicki 2023,9,Arteriovenous Nicking,https://people.eng.unimelb.edu.au/thivun/projects/AV_nicking_quantification/,av_nicking,cataloged,
+Krzywicki 2023,10,CHHSIE,https://blogs.kingston.ac.uk/retinal/chasedb1/,chase_db1,cataloged,
+Krzywicki 2023,11,CTDRD,https://www.kaggle.com/datasets/gilescodes/cropped-train-diabetic-retinopathy-detection,eyepacs,related_release,"Provider lists “cropped-train-diabetic-retinopathy-detection”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,12,Calibration level 1,https://www.kaggle.com/datasets/andrewmvd/retinal-disease-classification,rfmid,cataloged,Provider lists “Retinal Disease Classification”. The cited provider identifies RFMiD. The review calls it Calibration level 1.
+Krzywicki 2023,13,Cardiacemboli,https://www.kaggle.com/datasets/fareesamasroor/cardiacemboli,,unresolved,Provider lists “cardiacemboli”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,14,DDR,https://www.kaggle.com/datasets/mariaherrerot/ddrdataset,ddr,cataloged,Provider lists “DDR dataset”.
+Krzywicki 2023,15,DEFRIOVAA,https://medicine.uiowa.edu/eye/abramoff/,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,16,DFFIFTSODR Version 0.1,https://zenodo.org/record/4532361#.Yrr5sOzP1W4,paraguay_dr,cataloged,
+Krzywicki 2023,17,DFFIFTSODR Version 0.2,https://zenodo.org/record/4647952#.YtRttC-plQI,paraguay_dr,cataloged,
+Krzywicki 2023,18,DFFIFTSODR Version 0.3,https://zenodo.org/record/4891308#.YtRwDS-plQI,paraguay_dr,cataloged,
+Krzywicki 2023,19,DHRFID,https://www.kaggle.com/datasets/nikkich9/derbi-hackathon-retinal-fundus-image-dataset,vietai_retinal_disease,related_release,"Provider lists “Derbi_Hackathon_Retinal_Fundus_Image_Dataset”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,20,DOFIFVSDOHRDRAP,https://data.mendeley.com/datasets/3csr652p9y/1,afio_fundus_vessels,cataloged,
+Krzywicki 2023,21,DOOAFI Version 1,https://data.mendeley.com/datasets/2rnnz5nz74/1,data_oct_fundus_glaucoma,cataloged,
+Krzywicki 2023,22,DOOAFI Version 2,https://data.mendeley.com/datasets/2rnnz5nz74/2,data_oct_fundus_glaucoma,cataloged,
+Krzywicki 2023,23,DR (resized),https://www.kaggle.com/datasets/tanlikesmath/diabetic-retinopathy-resized,eyepacs,related_release,"Provider lists “Diabetic Retinopathy (resized)”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,24,DR 1,https://figshare.com/articles/dataset/Advancing_Bag_of_Visual_Words_Representations_for_Lesion_Classification_in_Retinal_Images/953671/2,dr1_unifesp,cataloged,
+Krzywicki 2023,25,DR 2,https://figshare.com/articles/dataset/Advancing_Bag_of_Visual_Words_Representations_for_Lesion_Classification_in_Retinal_Images/953671/3,dr2_unifesp,cataloged,
+Krzywicki 2023,26,DR 3,https://www.kaggle.com/datasets/rutujachaudhari/diabetic-retinopathy,,unresolved,Provider lists “diabetic retinopathy”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,27,DR 4,https://www.kaggle.com/datasets/mustaqimabrar/diabeticretinopathy,eyepacs,related_release,"Provider lists “Diabetic-Retinopathy”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,28,DR 5,https://www.kaggle.com/datasets/himanshuagarwal1998/diabetic-retinopathy,,unresolved,Provider lists “Diabetic Retinopathy”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,29,DR 6,https://www.kaggle.com/datasets/analaura000/diabetic-retinopathy,,unresolved,Provider lists “Diabetic Retinopathy”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,30,DR 7,https://www.kaggle.com/datasets/kameshwarandhayalan/diabetic-retinopathy,eyepacs,related_release,"Provider lists “diabetic retinopathy”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,31,DR2015DCR,https://www.kaggle.com/datasets/sovitrath/diabetic-retinopathy-2015-data-colored-resized,eyepacs,related_release,"Provider lists “Diabetic Retinopathy 2015 Data Colored Resized”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,32,DR224 × 2242019,https://www.kaggle.com/datasets/sovitrath/diabetic-retinopathy-224x224-2019-data,aptos2019,related_release,"Provider lists “Diabetic Retinopathy 224x224 (2019 Data)”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,33,DR224 × 224GF,https://www.kaggle.com/datasets/sovitrath/diabetic-retinopathy-224x224-gaussian-filtered,aptos2019,related_release,"Provider lists “Diabetic Retinopathy 224x224 Gaussian Filtered”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,34,DR224 × 224GI,https://www.kaggle.com/datasets/sovitrath/diabetic-retinopathy-224x224-grayscale-images,aptos2019,related_release,"Provider lists “Diabetic Retinopathy 224x224 Grayscale Images”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,35,DRA,https://www.kaggle.com/datasets/amanneo/diabetic-retinopathy-resized-arranged,eyepacs,related_release,"Provider lists “Diabetic Retinopathy Arranged”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,36,DRB,https://www.kaggle.com/datasets/kushagratandon12/diabetic-retinopathy-balanced,,unresolved,Provider lists “Diabetic_Retinopathy_Balanced”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,37,DRBDC,https://www.kaggle.com/datasets/makrovh/diabetic-retinopathy-blindness-detection-c-data,eyepacs,related_release,"Provider lists “Diabetic Retinopathy Blindness Detection c_data”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,38,DRC,https://www.kaggle.com/datasets/dola1507108/diabetic-retinopathy-classified,eyepacs,related_release,"Provider lists “Diabetic Retinopathy Classified”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,39,DRC #2,https://www.kaggle.com/competitions/diabetic-retinopathy-classification-2/data,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,40,DRC 3,https://www.kaggle.com/competitions/retinopathy-classification-sai/data,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,41,DRD,https://www.kaggle.com/datasets/sachinkumar413/diabetic-retinopathy-dataset,,unresolved,Provider lists “Diabetic Retinopathy Dataset”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,42,DRD 2,https://www.kaggle.com/datasets/ahmedghazal54/diabetic-retinopathy-detection,eyepacs,related_release,"Provider lists “Diabetic Retinopathy Detection”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,43,DRD 3,https://www.kaggle.com/datasets/poojita2305/diabetic-retinopathy-detection,aptos2019,related_release,"Provider lists “Diabetic Retinopathy Detection”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,44,DRD 4,https://www.kaggle.com/datasets/mostafaeltalawy/diabetic-retinopathy-dataset,eyepacs,related_release,"Provider lists “Diabetic_Retinopathy_dataset”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,45,DRHARMDAGI,https://personalpages.manchester.ac.uk/staff/niall.p.mcloughlin/,dr_hagis,cataloged,
+Krzywicki 2023,46,DRIFONS,http://www.ia.uned.es/~ejcarmona/DRIONS-DB.html,drions_db,cataloged,
+Krzywicki 2023,47,DRIFVS,https://drive.grand-challenge.org,drive,cataloged,
+Krzywicki 2023,48,DRO,https://www.kaggle.com/datasets/dola1507108/diabetic-retinopathy-organized,eyepacs,related_release,"Provider lists “Diabetic Retinopathy Organized”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,49,DRPD,https://www.kaggle.com/datasets/sachinkumar413/diabetic-retinopathy-preprocessed-dataset,,unresolved,Provider lists “Diabetic Retinopathy Preprocessed Dataset”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,50,DRR300 × 300C,https://www.kaggle.com/datasets/shuvokkr/diabeticresized300,eyepacs,related_release,"Provider lists “diabetic-retinopathy-resized-300x300-cropped”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,51,DRS,https://www.kaggle.com/datasets/makjn10/diabetic-retinopathy-small,eyepacs,related_release,"Provider lists “Diabetic Retinopathy Small”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,52,DRTW,https://www.kaggle.com/datasets/dantealonso/diabeticretinopathytrainvalidation,eyepacs,related_release,"Provider lists “DiabeticRetinopathy-Train-Validation”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,53,DRU,https://www.kaggle.com/datasets/saipavansaketh/diabetic-retinopathy-unziped,eyepacs,related_release,"Provider lists “Diabetic Retinopathy Unziped”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,54,DR_2000,https://www.kaggle.com/datasets/zhizhid/dr-2000,eyepacs,related_release,"Provider lists “DR_2000”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,55,DR_201010,https://www.kaggle.com/datasets/aviagarwal123/dr-201010,eyepacs,related_release,"Provider lists “dr_201010”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,56,DeepDRiD,https://github.com/deepdrdoc/DeepDRiD/blob/master/README.md,deepdrid,cataloged,
+Krzywicki 2023,57,DiaRetDB1 V2.1,https://www.kaggle.com/datasets/nguyenhung1903/diaretdb1-v21,diaretdb1_v21,cataloged,Provider lists “DiaRetDB1 V2.1”.
+Krzywicki 2023,58,Diabetic,https://www.kaggle.com/datasets/muhamedahmed/diabetic,eyepacs,related_release,"Provider lists “diabetic”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,59,Diabetic Retinopathy Detection Processed,https://www.kaggle.com/datasets/alisalen/diabetic-retinopathy-detection-processed,eyepacs,related_release,"Provider lists “Diabetic Retinopathy Detection Processed”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,60,Drishti-GS,https://www.kaggle.com/datasets/lokeshsaipureddi/drishtigs-retina-dataset-for-onh-segmentation,drishti_gs,cataloged,Provider lists “Drishti-GS - RETINA DATASET FOR ONH SEGMENTATION”.
+Krzywicki 2023,61,Drishti-GS1,http://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php,drishti_gs,cataloged,
+Krzywicki 2023,62,EOptha Diabetic Retinopathy,https://www.kaggle.com/datasets/diveshthakker/eoptha-diabetic-retinopathy,e_ophtha,cataloged,Provider lists “EOptha Diabetic Retinopathy”.
+Krzywicki 2023,63,EPACS,https://www.kaggle.com/c/diabetic-retinopathy-detection,eyepacs,cataloged,
+Krzywicki 2023,64,Eye Dataset Workshop,https://www.kaggle.com/datasets/bishalbanerjee/eye-dataset,eyepacs,related_release,"Provider lists “Eye_Dataset_Workshop”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,65,FID,https://www.kaggle.com/datasets/iamachal/fundus-image-dataset,,unresolved,Provider lists “Fundus Image Dataset”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,66,FIRD,https://projects.ics.forth.gr/cvrl/fire/,fire,cataloged,
+Krzywicki 2023,67,Fundus,https://www.kaggle.com/datasets/izander/fundus,,unresolved,Provider lists “fundus”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,68,Fundus Images,https://www.kaggle.com/datasets/klmsathishkumar/fundus-images,,unresolved,Provider lists “Fundus Images”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,69,Fundus_DR,https://www.kaggle.com/datasets/spikeetech/fundus-dr,eyepacs,related_release,"Provider lists “Fundus_DR”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,70,Fundusvessels,https://aistudio.baidu.com/aistudio/datasetdetail/122940,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,71,GFDR 2,https://www.kaggle.com/datasets/balnyaupane/gaussian-filtered-diabetic-retinopathy,aptos2019,related_release,"Provider lists “Gaussian_Filtered_Diabetic_Retinopathy”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,72,Glaucoma Fundus,https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/1YRRAC,harvard_glaucoma,cataloged,
+Krzywicki 2023,73,HEIME,https://github.com/lgiancaUTH/HEI-MED,hei_med,cataloged,
+Krzywicki 2023,74,HRFQA,https://www5.cs.fau.de/research/data/fundus-images/,hrf_quality,cataloged,
+Krzywicki 2023,75,HRFQS,https://www5.cs.fau.de/research/data/fundus-images/,hrf,cataloged,
+Krzywicki 2023,76,IARMD,http://ai.baidu.com/broad/introduction,ichallenge_amd,cataloged,
+Krzywicki 2023,77,IDRID,https://idrid.grand-challenge.org/Rules/,idrid,cataloged,
+Krzywicki 2023,78,INSFPIOTRAR,https://medicine.uiowa.edu/eye/inspire-datasets,inspire_avr,cataloged,
+Krzywicki 2023,79,INSFPIOTRS,https://medicine.uiowa.edu/eye/inspire-datasets,inspire_stereo,cataloged,
+Krzywicki 2023,80,IPM,http://ai.baidu.com/broad/subordinate?dataset=pm,palm,cataloged,
+Krzywicki 2023,81,IRC,https://www.kaggle.com/datasets/dineswarreddy/indian-retina-classification,idrid,related_release,"Provider lists “Indian_Retina_Classification”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,82,ISBI_2021_Retina_23,https://www.kaggle.com/datasets/bachaboos/isbi-2021-retina-23,,unresolved,Provider lists “ISBI_2021_Retina_23”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,83,ISBI_RETINA_TEST,https://www.kaggle.com/datasets/bachaboos/isbi-retina-test,,unresolved,Provider lists “ISBI_RETINA_TEST”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,84,JSIEC,https://www.kaggle.com/linchundan/fundusimage1000,jsiec,cataloged,
+Krzywicki 2023,85,Jichi DR,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179790#sec006,jichi,cataloged,
+Krzywicki 2023,86,LSABG,https://github.com/smilell/AG-CNN,lag,cataloged,
+Krzywicki 2023,87,Messidor-2,https://www.adcis.net/en/third-party/messidor2/,messidor2,cataloged,
+Krzywicki 2023,88,ODIR,https://odir2019.grand-challenge.org/Download/,odir2019,cataloged,
+Krzywicki 2023,89,ODR,https://www.kaggle.com/datasets/andrewmvd/ocular-disease-recognition-odir5k,odir2019,cataloged,Provider lists “Ocular Disease Recognition”.
+Krzywicki 2023,90,OFOAOS,https://aistudio.baidu.com/aistudio/datasetdetail/122940,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,91,Papila Version 1,https://figshare.com/articles/dataset/PAPILA/14798004/1,papila,cataloged,
+Krzywicki 2023,92,Papila Version 2,https://figshare.com/articles/dataset/PAPILA/14798004,papila,cataloged,
+Krzywicki 2023,93,R20152019BDI,https://www.kaggle.com/datasets/benjaminwarner/resized-2015-2019-blindness-detection-images,eyepacs|aptos2019,related_release,"Provider lists “Resized 2015 & 2019 Blindness Detection Images”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,94,REFUGE Challenge 2020,https://refuge.grand-challenge.org/,refuge2,related_release,"Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,95,RFGC,https://ai.baidu.com/broad/download?dataset=gon,refuge_2018,cataloged,
+Krzywicki 2023,96,RFI,https://www.kaggle.com/datasets/kssanjaynithish03/retinal-fundus-images,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,97,RFIFGA,https://deepblue.lib.umich.edu/data/concern/data_sets/3b591905z?locale=en,riga,cataloged,
+Krzywicki 2023,98,RFIR,https://www.kaggle.com/datasets/andrewmvd/fundus-image-registration,fire,cataloged,Provider lists “Retina Fundus Image Registration”.
+Krzywicki 2023,99,RIM-ONE Version 2,http://medimrg.webs.ull.es/research/downloads/,rim_one_r2,cataloged,
+Krzywicki 2023,100,RIM-ONE Version 3,http://medimrg.webs.ull.es/research/downloads/,rim_one_r3,cataloged,
+Krzywicki 2023,101,RITE,https://www.kaggle.com/datasets/priyanagda/ritedataset,rite,cataloged,Provider lists “RITE-Dataset”.
+Krzywicki 2023,102,RODRD,http://www.rodrep.com/longitudinal-diabetic-retinopathy-screening—description.html,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,103,RVCSF,https://www.kaggle.com/datasets/aifahim/retinal-vassel-combine-same-format,chase_db1,related_release,"Provider lists “Retinal vassel combine same format”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,104,Retina,https://www.kaggle.com/jr2ngb/cataractdataset,cataract,cataloged,
+Krzywicki 2023,105,Retina Online Challenge,http://webeye.ophth.uiowa.edu/ROC/,roc,cataloged,
+Krzywicki 2023,106,Retina_Quality,https://www.kaggle.com/datasets/beatrizsimoes/retina-quality,,unresolved,Provider lists “retina_quality”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,107,Retinagen,https://www.kaggle.com/datasets/hebamohamed/retinagen,,unresolved,Provider lists “retinagen”. Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,108,Retinal Vessel Tortuosity,http://bioimlab.dei.unipd.it/Retinal%20Vessel%20Tortuosity.htm,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,109,Retinal_tiny,https://www.kaggle.com/datasets/ustinianw/retinal-tiny,eyepacs,related_release,"Provider lists “Retinal_tiny”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,110,SAOTR,http://cecas.clemson.edu/~ahoover/stare/,stare,cataloged,
+Krzywicki 2023,111,SDRD,https://www.kaggle.com/datasets/balnyaupane/small-diabetic-retinopathy-dataset,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,112,SUSTech-SYSU,https://www.kaggle.com/datasets/mariaherrerot/the-sustechsysu-dataset,sustech_sysu,cataloged,Provider lists “The SUSTech-SYSU dataset”.
+Krzywicki 2023,113,Sydney Innovation Challenge 2019,https://www.kaggle.com/competitions/innovation-challenge-2019/data,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,114,VACRDD,https://www.kaggle.com/competitions/vietai-advance-retinal-disease-detection-2020/data,vietai_retinal_disease,cataloged,
+Krzywicki 2023,115,VIFTCOTAVR,http://www.varpa.es/research/ophtalmology.html#vicavr,,unresolved,Independent image provenance or current provider distribution remains unresolved.
+Krzywicki 2023,116,WIDE,http://people.duke.edu/~sf59/Estrada_TMI_2015_dataset.htm,wide_av,cataloged,
+Krzywicki 2023,117,William Hoyt,https://novel.utah.edu/Hoyt/,hoyt_collection,cataloged,
+Krzywicki 2023,118,Yangxi,https://zenodo.org/record/3393265#.XazZaOgzbIV,yangxi,cataloged,
+Krzywicki 2023,119,dr15_test,https://www.kaggle.com/datasets/nawa393/dr15_test,eyepacs,related_release,"Provider lists “dr15_test”. Related catalog source identified from the listing, description or file identifiers. The linked distribution may be transformed or partial."
+Krzywicki 2023,120,merged_retina_datasets,https://www.kaggle.com/datasets/makorromanuel/merged-retina-datasets,,unresolved,Provider lists “merged_retina_datasets”. Independent image provenance or current provider distribution remains unresolved.

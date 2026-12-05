@@ -1,0 +1,348 @@
+platform,id,provider_url,title,matched_terms
+huggingface,ADHIZ/octagonz,https://huggingface.co/datasets/ADHIZ/octagonz,ADHIZ/octagonz,OCTA
+huggingface,AbrarShahid/diabetic_retinopathy_rohingya,https://huggingface.co/datasets/AbrarShahid/diabetic_retinopathy_rohingya,AbrarShahid/diabetic_retinopathy_rohingya,diabetic retinopathy|retinopathy
+huggingface,AlexeyGHT/Fundus_CFP,https://huggingface.co/datasets/AlexeyGHT/Fundus_CFP,AlexeyGHT/Fundus_CFP,fundus
+huggingface,AswanthCManoj/glaucoma-backups-v2,https://huggingface.co/datasets/AswanthCManoj/glaucoma-backups-v2,AswanthCManoj/glaucoma-backups-v2,glaucoma
+huggingface,AswanthCManoj/glaucoma-images-dataset-v2,https://huggingface.co/datasets/AswanthCManoj/glaucoma-images-dataset-v2,AswanthCManoj/glaucoma-images-dataset-v2,glaucoma
+huggingface,AswanthCManoj/glaucoma_diagnosis_json_analysis,https://huggingface.co/datasets/AswanthCManoj/glaucoma_diagnosis_json_analysis,AswanthCManoj/glaucoma_diagnosis_json_analysis,glaucoma
+huggingface,BaekSeungJu/Ophthalmology-EQA-v2,https://huggingface.co/datasets/BaekSeungJu/Ophthalmology-EQA-v2,BaekSeungJu/Ophthalmology-EQA-v2,ophthalmology
+huggingface,BaekSeungJu/Ophthalmology-EQA-v3,https://huggingface.co/datasets/BaekSeungJu/Ophthalmology-EQA-v3,BaekSeungJu/Ophthalmology-EQA-v3,ophthalmology
+huggingface,BaekSeungJu/Ophthalmology-MCQA-v2,https://huggingface.co/datasets/BaekSeungJu/Ophthalmology-MCQA-v2,BaekSeungJu/Ophthalmology-MCQA-v2,ophthalmology
+huggingface,BaekSeungJu/Ophthalmology-MCQA-v3,https://huggingface.co/datasets/BaekSeungJu/Ophthalmology-MCQA-v3,BaekSeungJu/Ophthalmology-MCQA-v3,ophthalmology
+huggingface,BaekSeungJu/Ophthalmology-PubMed-Corpus,https://huggingface.co/datasets/BaekSeungJu/Ophthalmology-PubMed-Corpus,BaekSeungJu/Ophthalmology-PubMed-Corpus,ophthalmology
+huggingface,BaekSeungJu/Ophthalmology-Textbook-Corpus,https://huggingface.co/datasets/BaekSeungJu/Ophthalmology-Textbook-Corpus,BaekSeungJu/Ophthalmology-Textbook-Corpus,ophthalmology
+huggingface,BeefyPotato/Diabetic-Retinopathy-Images-224x224,https://huggingface.co/datasets/BeefyPotato/Diabetic-Retinopathy-Images-224x224,BeefyPotato/Diabetic-Retinopathy-Images-224x224,diabetic retinopathy|retinopathy
+huggingface,BharathK333/DOOMGAN-Ocular-Morphs,https://huggingface.co/datasets/BharathK333/DOOMGAN-Ocular-Morphs,BharathK333/DOOMGAN-Ocular-Morphs,ocular
+huggingface,Bhavani-23/Ocularone-Hazard-Vest-Dataset,https://huggingface.co/datasets/Bhavani-23/Ocularone-Hazard-Vest-Dataset,Bhavani-23/Ocularone-Hazard-Vest-Dataset,ocular
+huggingface,CAIR-M3LLM/Ophthalmology20k,https://huggingface.co/datasets/CAIR-M3LLM/Ophthalmology20k,CAIR-M3LLM/Ophthalmology20k,ophthalmology
+huggingface,CAIR-M3LLM/Ophthalmology_20k,https://huggingface.co/datasets/CAIR-M3LLM/Ophthalmology_20k,CAIR-M3LLM/Ophthalmology_20k,ophthalmology
+huggingface,CSUSaltyfish/retinal_dataset,https://huggingface.co/datasets/CSUSaltyfish/retinal_dataset,CSUSaltyfish/retinal_dataset,retina|retinal
+huggingface,Danish45/Glaucoma,https://huggingface.co/datasets/Danish45/Glaucoma,Danish45/Glaucoma,glaucoma
+huggingface,DoB24/fundus-10class-augmented,https://huggingface.co/datasets/DoB24/fundus-10class-augmented,DoB24/fundus-10class-augmented,fundus
+huggingface,FBK2001/MM-Retinal-Reason,https://huggingface.co/datasets/FBK2001/MM-Retinal-Reason,FBK2001/MM-Retinal-Reason,retina|retinal
+huggingface,Falah/eye-disease-dataset,https://huggingface.co/datasets/Falah/eye-disease-dataset,Falah/eye-disease-dataset,eye disease
+huggingface,Fyodorr/Dataset-Fundus,https://huggingface.co/datasets/Fyodorr/Dataset-Fundus,Fyodorr/Dataset-Fundus,fundus
+huggingface,Genentech/retinal-datasets,https://huggingface.co/datasets/Genentech/retinal-datasets,Genentech/retinal-datasets,retina|retinal
+huggingface,Gowtham25/Fundus-Image-Segmentation,https://huggingface.co/datasets/Gowtham25/Fundus-Image-Segmentation,Gowtham25/Fundus-Image-Segmentation,fundus
+huggingface,IbrahimSeven/medgemma-1.5-4b-fundus-cot-eval,https://huggingface.co/datasets/IbrahimSeven/medgemma-1.5-4b-fundus-cot-eval,IbrahimSeven/medgemma-1.5-4b-fundus-cot-eval,fundus
+huggingface,IshantSingh94/RetinaReplay,https://huggingface.co/datasets/IshantSingh94/RetinaReplay,IshantSingh94/RetinaReplay,retina
+huggingface,Jinjing08/fundus,https://huggingface.co/datasets/Jinjing08/fundus,Jinjing08/fundus,fundus
+huggingface,JoshuaKelleyDs/Retina2,https://huggingface.co/datasets/JoshuaKelleyDs/Retina2,JoshuaKelleyDs/Retina2,retina
+huggingface,KapoorLabs-UCL/ucl_octavian_dataset,https://huggingface.co/datasets/KapoorLabs-UCL/ucl_octavian_dataset,KapoorLabs-UCL/ucl_octavian_dataset,OCTA
+huggingface,Kuvalesh/Diabetic_Retinopathy_Dataset,https://huggingface.co/datasets/Kuvalesh/Diabetic_Retinopathy_Dataset,Kuvalesh/Diabetic_Retinopathy_Dataset,diabetic retinopathy|retinopathy
+huggingface,Lee1219/RETINA,https://huggingface.co/datasets/Lee1219/RETINA,Lee1219/RETINA,retina
+huggingface,Lennyox/hazardous_driving_eye_gaze,https://huggingface.co/datasets/Lennyox/hazardous_driving_eye_gaze,Lennyox/hazardous_driving_eye_gaze,eye gaze
+huggingface,LeonardoTiger/octane,https://huggingface.co/datasets/LeonardoTiger/octane,LeonardoTiger/octane,OCTA
+huggingface,Luxuriant16/OCTA-CVD,https://huggingface.co/datasets/Luxuriant16/OCTA-CVD,Luxuriant16/OCTA-CVD,OCTA
+huggingface,Maheshreddy1705/Ophthalmology20k,https://huggingface.co/datasets/Maheshreddy1705/Ophthalmology20k,Maheshreddy1705/Ophthalmology20k,ophthalmology
+huggingface,Maheshreddy1705/Ophthalmology_20k,https://huggingface.co/datasets/Maheshreddy1705/Ophthalmology_20k,Maheshreddy1705/Ophthalmology_20k,ophthalmology
+huggingface,Mateo4/cataract-101-generated,https://huggingface.co/datasets/Mateo4/cataract-101-generated,Mateo4/cataract-101-generated,cataract
+huggingface,MeteorElf/Fundus-MMBench,https://huggingface.co/datasets/MeteorElf/Fundus-MMBench,MeteorElf/Fundus-MMBench,fundus
+huggingface,NeoRedcraft/Retinal_Fundus_Images,https://huggingface.co/datasets/NeoRedcraft/Retinal_Fundus_Images,NeoRedcraft/Retinal_Fundus_Images,fundus|retina|retinal
+huggingface,Nj-1111/Glaucoma_Dataset,https://huggingface.co/datasets/Nj-1111/Glaucoma_Dataset,Nj-1111/Glaucoma_Dataset,glaucoma
+huggingface,Octa7000/eval_act_pick_cube_hand,https://huggingface.co/datasets/Octa7000/eval_act_pick_cube_hand,Octa7000/eval_act_pick_cube_hand,OCTA
+huggingface,Octa7000/eval_act_so101_pick_cube,https://huggingface.co/datasets/Octa7000/eval_act_so101_pick_cube,Octa7000/eval_act_so101_pick_cube,OCTA
+huggingface,Octa7000/so101_pick_cube,https://huggingface.co/datasets/Octa7000/so101_pick_cube,Octa7000/so101_pick_cube,OCTA
+huggingface,Octa7000/so101_pick_cube_hand,https://huggingface.co/datasets/Octa7000/so101_pick_cube_hand,Octa7000/so101_pick_cube_hand,OCTA
+huggingface,OctaZixTV/test,https://huggingface.co/datasets/OctaZixTV/test,OctaZixTV/test,OCTA
+huggingface,OctagonAIDevs/octagon_egocentric_video,https://huggingface.co/datasets/OctagonAIDevs/octagon_egocentric_video,OctagonAIDevs/octagon_egocentric_video,OCTA
+huggingface,Octapod/aloha_blue,https://huggingface.co/datasets/Octapod/aloha_blue,Octapod/aloha_blue,OCTA
+huggingface,Octapod/aloha_game,https://huggingface.co/datasets/Octapod/aloha_game,Octapod/aloha_game,OCTA
+huggingface,Octapod/aloha_green,https://huggingface.co/datasets/Octapod/aloha_green,Octapod/aloha_green,OCTA
+huggingface,Octapod/aloha_hand,https://huggingface.co/datasets/Octapod/aloha_hand,Octapod/aloha_hand,OCTA
+huggingface,Octapod/aloha_kubeba,https://huggingface.co/datasets/Octapod/aloha_kubeba,Octapod/aloha_kubeba,OCTA
+huggingface,Octapod/aloha_kubeba_correct,https://huggingface.co/datasets/Octapod/aloha_kubeba_correct,Octapod/aloha_kubeba_correct,OCTA
+huggingface,Octapod/aloha_kubeba_extend,https://huggingface.co/datasets/Octapod/aloha_kubeba_extend,Octapod/aloha_kubeba_extend,OCTA
+huggingface,Octapod/aloha_kubeba_extend_hundred_new,https://huggingface.co/datasets/Octapod/aloha_kubeba_extend_hundred_new,Octapod/aloha_kubeba_extend_hundred_new,OCTA
+huggingface,Octapod/aloha_mango,https://huggingface.co/datasets/Octapod/aloha_mango,Octapod/aloha_mango,OCTA
+huggingface,Octapod/aloha_pink,https://huggingface.co/datasets/Octapod/aloha_pink,Octapod/aloha_pink,OCTA
+huggingface,Octapod/aloha_pink_ii,https://huggingface.co/datasets/Octapod/aloha_pink_ii,Octapod/aloha_pink_ii,OCTA
+huggingface,Octapod/aloha_pink_iii,https://huggingface.co/datasets/Octapod/aloha_pink_iii,Octapod/aloha_pink_iii,OCTA
+huggingface,Octapod/aloha_pink_iii_angles,https://huggingface.co/datasets/Octapod/aloha_pink_iii_angles,Octapod/aloha_pink_iii_angles,OCTA
+huggingface,Octapod/aloha_red,https://huggingface.co/datasets/Octapod/aloha_red,Octapod/aloha_red,OCTA
+huggingface,Octapod/aloha_yellow,https://huggingface.co/datasets/Octapod/aloha_yellow,Octapod/aloha_yellow,OCTA
+huggingface,Octapod/eval_aloha_pink,https://huggingface.co/datasets/Octapod/eval_aloha_pink,Octapod/eval_aloha_pink,OCTA
+huggingface,Octapod/eval_aloha_red,https://huggingface.co/datasets/Octapod/eval_aloha_red,Octapod/eval_aloha_red,OCTA
+huggingface,Octatom/langtech-lab1,https://huggingface.co/datasets/Octatom/langtech-lab1,Octatom/langtech-lab1,OCTA
+huggingface,Octatom/langtech-lab2,https://huggingface.co/datasets/Octatom/langtech-lab2,Octatom/langtech-lab2,OCTA
+huggingface,Octaviafgg/bcgjyhjcyhj,https://huggingface.co/datasets/Octaviafgg/bcgjyhjcyhj,Octaviafgg/bcgjyhjcyhj,OCTA
+huggingface,Octaviafgg/ctgfh,https://huggingface.co/datasets/Octaviafgg/ctgfh,Octaviafgg/ctgfh,OCTA
+huggingface,Octaviafgg/ctyujctf,https://huggingface.co/datasets/Octaviafgg/ctyujctf,Octaviafgg/ctyujctf,OCTA
+huggingface,Octaviafgg/cvfghxdfhgxdf,https://huggingface.co/datasets/Octaviafgg/cvfghxdfhgxdf,Octaviafgg/cvfghxdfhgxdf,OCTA
+huggingface,Octaviafgg/fujtyeghxd,https://huggingface.co/datasets/Octaviafgg/fujtyeghxd,Octaviafgg/fujtyeghxd,OCTA
+huggingface,Octaviafgg/gxdfh,https://huggingface.co/datasets/Octaviafgg/gxdfh,Octaviafgg/gxdfh,OCTA
+huggingface,Octaviafgg/hgnvjh,https://huggingface.co/datasets/Octaviafgg/hgnvjh,Octaviafgg/hgnvjh,OCTA
+huggingface,Octaviafgg/hjkyhjkvyh,https://huggingface.co/datasets/Octaviafgg/hjkyhjkvyh,Octaviafgg/hjkyhjkvyh,OCTA
+huggingface,Octaviafgg/hxrfgtdrfg,https://huggingface.co/datasets/Octaviafgg/hxrfgtdrfg,Octaviafgg/hxrfgtdrfg,OCTA
+huggingface,Octaviafgg/hyjuyj,https://huggingface.co/datasets/Octaviafgg/hyjuyj,Octaviafgg/hyjuyj,OCTA
+huggingface,Octaviafgg/jghjuyki,https://huggingface.co/datasets/Octaviafgg/jghjuyki,Octaviafgg/jghjuyki,OCTA
+huggingface,Octaviafgg/ryxexgh,https://huggingface.co/datasets/Octaviafgg/ryxexgh,Octaviafgg/ryxexgh,OCTA
+huggingface,Octaviafgg/sxexwserwt,https://huggingface.co/datasets/Octaviafgg/sxexwserwt,Octaviafgg/sxexwserwt,OCTA
+huggingface,Octaviafgg/tcrftu,https://huggingface.co/datasets/Octaviafgg/tcrftu,Octaviafgg/tcrftu,OCTA
+huggingface,Octaviafgg/tujht,https://huggingface.co/datasets/Octaviafgg/tujht,Octaviafgg/tujht,OCTA
+huggingface,Octaviafgg/txertgd,https://huggingface.co/datasets/Octaviafgg/txertgd,Octaviafgg/txertgd,OCTA
+huggingface,Octaviafgg/vbgchdrfy,https://huggingface.co/datasets/Octaviafgg/vbgchdrfy,Octaviafgg/vbgchdrfy,OCTA
+huggingface,Octaviafgg/vbxdryr,https://huggingface.co/datasets/Octaviafgg/vbxdryr,Octaviafgg/vbxdryr,OCTA
+huggingface,Octaviafgg/xdffxg,https://huggingface.co/datasets/Octaviafgg/xdffxg,Octaviafgg/xdffxg,OCTA
+huggingface,Octaviafgg/xdfh,https://huggingface.co/datasets/Octaviafgg/xdfh,Octaviafgg/xdfh,OCTA
+huggingface,Octaviafgg/xdrtxretg,https://huggingface.co/datasets/Octaviafgg/xdrtxretg,Octaviafgg/xdrtxretg,OCTA
+huggingface,Octaviafgg/xsetgd,https://huggingface.co/datasets/Octaviafgg/xsetgd,Octaviafgg/xsetgd,OCTA
+huggingface,Octaviafgg/yuhkiv,https://huggingface.co/datasets/Octaviafgg/yuhkiv,Octaviafgg/yuhkiv,OCTA
+huggingface,Octaviafgg/yuhvi,https://huggingface.co/datasets/Octaviafgg/yuhvi,Octaviafgg/yuhvi,OCTA
+huggingface,Octaviafgg/yxrtyrftx,https://huggingface.co/datasets/Octaviafgg/yxrtyrftx,Octaviafgg/yxrtyrftx,OCTA
+huggingface,Octaviafgg/zsrtfgzxe,https://huggingface.co/datasets/Octaviafgg/zsrtfgzxe,Octaviafgg/zsrtfgzxe,OCTA
+huggingface,Octaviafgg/zsrtfgzxet,https://huggingface.co/datasets/Octaviafgg/zsrtfgzxet,Octaviafgg/zsrtfgzxet,OCTA
+huggingface,Octavian-labs/eva_cynill-v2,https://huggingface.co/datasets/Octavian-labs/eva_cynill-v2,Octavian-labs/eva_cynill-v2,OCTA
+huggingface,Octavian-labs/instagram-character-prompt-skeletons,https://huggingface.co/datasets/Octavian-labs/instagram-character-prompt-skeletons,Octavian-labs/instagram-character-prompt-skeletons,OCTA
+huggingface,Octavian-labs/instagram-fashion-prompts-v1,https://huggingface.co/datasets/Octavian-labs/instagram-fashion-prompts-v1,Octavian-labs/instagram-fashion-prompts-v1,OCTA
+huggingface,Octavian-labs/photorealistic-instagram-prompt-framework,https://huggingface.co/datasets/Octavian-labs/photorealistic-instagram-prompt-framework,Octavian-labs/photorealistic-instagram-prompt-framework,OCTA
+huggingface,Octavian10/c-tutor-master-dataset,https://huggingface.co/datasets/Octavian10/c-tutor-master-dataset,Octavian10/c-tutor-master-dataset,OCTA
+huggingface,Octavian123/bigclit,https://huggingface.co/datasets/Octavian123/bigclit,Octavian123/bigclit,OCTA
+huggingface,Octavian97/Echoes,https://huggingface.co/datasets/Octavian97/Echoes,Octavian97/Echoes,OCTA
+huggingface,Octavio-Santana/prompt-injection-attack-detection-multilingual,https://huggingface.co/datasets/Octavio-Santana/prompt-injection-attack-detection-multilingual,Octavio-Santana/prompt-injection-attack-detection-multilingual,OCTA
+huggingface,OctavioClamont/Detecting_Premature_Problem_Solving_in_Counseling_Responses,https://huggingface.co/datasets/OctavioClamont/Detecting_Premature_Problem_Solving_in_Counseling_Responses,OctavioClamont/Detecting_Premature_Problem_Solving_in_Counseling_Responses,OCTA
+huggingface,OctoMed/RetinaMNIST,https://huggingface.co/datasets/OctoMed/RetinaMNIST,OctoMed/RetinaMNIST,retina
+huggingface,OcularAIInc/AMERICAN-ENGLISH-TRANSCRIBED-HIFI-FULL-DUPLEX-TWO-SPEAKER-CONVERSATIONAL-DATASET-SAMPLE,https://huggingface.co/datasets/OcularAIInc/AMERICAN-ENGLISH-TRANSCRIBED-HIFI-FULL-DUPLEX-TWO-SPEAKER-CONVERSATIONAL-DATASET-SAMPLE,OcularAIInc/AMERICAN-ENGLISH-TRANSCRIBED-HIFI-FULL-DUPLEX-TWO-SPEAKER-CONVERSATIONAL-DATASET-SAMPLE,ocular
+huggingface,OcularAIInc/AmericanEnglishFullDuplexTwoSpeakerConversationalDataset,https://huggingface.co/datasets/OcularAIInc/AmericanEnglishFullDuplexTwoSpeakerConversationalDataset,OcularAIInc/AmericanEnglishFullDuplexTwoSpeakerConversationalDataset,ocular
+huggingface,OcularAIInc/PromptBased-AmericanEnglishFullDuplexTwoSpeakerConversationalDataset-Sample,https://huggingface.co/datasets/OcularAIInc/PromptBased-AmericanEnglishFullDuplexTwoSpeakerConversationalDataset-Sample,OcularAIInc/PromptBased-AmericanEnglishFullDuplexTwoSpeakerConversationalDataset-Sample,ocular
+huggingface,OcularAIInc/PromptBased-BritishEnglishFullDuplexTwoSpeakerConversationalDataset-Sample,https://huggingface.co/datasets/OcularAIInc/PromptBased-BritishEnglishFullDuplexTwoSpeakerConversationalDataset-Sample,OcularAIInc/PromptBased-BritishEnglishFullDuplexTwoSpeakerConversationalDataset-Sample,ocular
+huggingface,PJMixers-Dev/AP-Fundus-Suffix-Cleaner,https://huggingface.co/datasets/PJMixers-Dev/AP-Fundus-Suffix-Cleaner,PJMixers-Dev/AP-Fundus-Suffix-Cleaner,fundus
+huggingface,PJMixers-Dev/Fundus-105K,https://huggingface.co/datasets/PJMixers-Dev/Fundus-105K,PJMixers-Dev/Fundus-105K,fundus
+huggingface,PJMixers-Dev/Fundus-105K-Formatted,https://huggingface.co/datasets/PJMixers-Dev/Fundus-105K-Formatted,PJMixers-Dev/Fundus-105K-Formatted,fundus
+huggingface,PJMixers-Dev/Fundus-105K-Formatted-Qwen2.5-Coder-7B-Instruct-Classified,https://huggingface.co/datasets/PJMixers-Dev/Fundus-105K-Formatted-Qwen2.5-Coder-7B-Instruct-Classified,PJMixers-Dev/Fundus-105K-Formatted-Qwen2.5-Coder-7B-Instruct-Classified,fundus
+huggingface,PJMixers-Dev/Fundus-105K-Formatted-RAG-Gemini-1.5-Flash-ShareGPT,https://huggingface.co/datasets/PJMixers-Dev/Fundus-105K-Formatted-RAG-Gemini-1.5-Flash-ShareGPT,PJMixers-Dev/Fundus-105K-Formatted-RAG-Gemini-1.5-Flash-ShareGPT,fundus
+huggingface,PJMixers-Dev/Fundus-AP-News,https://huggingface.co/datasets/PJMixers-Dev/Fundus-AP-News,PJMixers-Dev/Fundus-AP-News,fundus
+huggingface,PJMixers-Dev/Fundus-AP-News-2,https://huggingface.co/datasets/PJMixers-Dev/Fundus-AP-News-2,PJMixers-Dev/Fundus-AP-News-2,fundus
+huggingface,PJMixers-Dev/Fundus-AP-News-2-Formatted,https://huggingface.co/datasets/PJMixers-Dev/Fundus-AP-News-2-Formatted,PJMixers-Dev/Fundus-AP-News-2-Formatted,fundus
+huggingface,PJMixers-Dev/Fundus-AP-News-Formatted,https://huggingface.co/datasets/PJMixers-Dev/Fundus-AP-News-Formatted,PJMixers-Dev/Fundus-AP-News-Formatted,fundus
+huggingface,PJMixers-Dev/Fundus-AP-News-Formatted-3-AutoSuffixCleaned,https://huggingface.co/datasets/PJMixers-Dev/Fundus-AP-News-Formatted-3-AutoSuffixCleaned,PJMixers-Dev/Fundus-AP-News-Formatted-3-AutoSuffixCleaned,fundus
+huggingface,PJMixers-Dev/Fundus-AP-News-Formatted-AutoSuffixCleaned,https://huggingface.co/datasets/PJMixers-Dev/Fundus-AP-News-Formatted-AutoSuffixCleaned,PJMixers-Dev/Fundus-AP-News-Formatted-AutoSuffixCleaned,fundus
+huggingface,PJMixers-Dev/Fundus-AP-News-Unwanted,https://huggingface.co/datasets/PJMixers-Dev/Fundus-AP-News-Unwanted,PJMixers-Dev/Fundus-AP-News-Unwanted,fundus
+huggingface,PJMixers-Dev/Fundus-AP-News-Unwanted-2,https://huggingface.co/datasets/PJMixers-Dev/Fundus-AP-News-Unwanted-2,PJMixers-Dev/Fundus-AP-News-Unwanted-2,fundus
+huggingface,PJMixers-Dev/Fundus-CC-2.5M,https://huggingface.co/datasets/PJMixers-Dev/Fundus-CC-2.5M,PJMixers-Dev/Fundus-CC-2.5M,fundus
+huggingface,PJMixers-Dev/Fundus-CC-2.5M-Formatted,https://huggingface.co/datasets/PJMixers-Dev/Fundus-CC-2.5M-Formatted,PJMixers-Dev/Fundus-CC-2.5M-Formatted,fundus
+huggingface,PJMixers-Dev/fundusnewsonly,https://huggingface.co/datasets/PJMixers-Dev/fundusnewsonly,PJMixers-Dev/fundusnewsonly,fundus
+huggingface,Peacein/color-fundus-eye,https://huggingface.co/datasets/Peacein/color-fundus-eye,Peacein/color-fundus-eye,fundus
+huggingface,PhilSad/eyegaze,https://huggingface.co/datasets/PhilSad/eyegaze,PhilSad/eyegaze,eye gaze
+huggingface,Preetiv1/EyeSafe-AI-Ophthalmology-Safety-Benchmark,https://huggingface.co/datasets/Preetiv1/EyeSafe-AI-Ophthalmology-Safety-Benchmark,Preetiv1/EyeSafe-AI-Ophthalmology-Safety-Benchmark,ophthalmology
+huggingface,QueerAgent1/octavia,https://huggingface.co/datasets/QueerAgent1/octavia,QueerAgent1/octavia,OCTA
+huggingface,RafeiKAr/eye_tracking_gazecapture,https://huggingface.co/datasets/RafeiKAr/eye_tracking_gazecapture,RafeiKAr/eye_tracking_gazecapture,eye gaze
+huggingface,Rami/Diabetic_Retinopathy_Preprocessed_Dataset_256x256,https://huggingface.co/datasets/Rami/Diabetic_Retinopathy_Preprocessed_Dataset_256x256,Rami/Diabetic_Retinopathy_Preprocessed_Dataset_256x256,diabetic retinopathy|retinopathy
+huggingface,Reduanul1997/Repository_processed_dataset_Macular,https://huggingface.co/datasets/Reduanul1997/Repository_processed_dataset_Macular,Reduanul1997/Repository_processed_dataset_Macular,macular
+huggingface,RubySpeedy/Diabetic-Retinopathy-Kaggle,https://huggingface.co/datasets/RubySpeedy/Diabetic-Retinopathy-Kaggle,RubySpeedy/Diabetic-Retinopathy-Kaggle,diabetic retinopathy|retinopathy
+huggingface,SM200203102097/eyeDiseasesDetectionModel,https://huggingface.co/datasets/SM200203102097/eyeDiseasesDetectionModel,SM200203102097/eyeDiseasesDetectionModel,eye disease
+huggingface,Sakib232909/DRIVE-digital-retinal-images-for-vessel-extraction,https://huggingface.co/datasets/Sakib232909/DRIVE-digital-retinal-images-for-vessel-extraction,Sakib232909/DRIVE-digital-retinal-images-for-vessel-extraction,retina|retinal
+huggingface,Shakirhussayn/diabetic-retinopathy-aptos,https://huggingface.co/datasets/Shakirhussayn/diabetic-retinopathy-aptos,Shakirhussayn/diabetic-retinopathy-aptos,diabetic retinopathy|retinopathy
+huggingface,SumitMdhr/glaucoma,https://huggingface.co/datasets/SumitMdhr/glaucoma,SumitMdhr/glaucoma,glaucoma
+huggingface,SyedaParsa/retinaldisease,https://huggingface.co/datasets/SyedaParsa/retinaldisease,SyedaParsa/retinaldisease,retina|retinal
+huggingface,Syokan/OctantFake,https://huggingface.co/datasets/Syokan/OctantFake,Syokan/OctantFake,OCTA
+huggingface,Tejaswini628/aptos-fundus-images,https://huggingface.co/datasets/Tejaswini628/aptos-fundus-images,Tejaswini628/aptos-fundus-images,fundus
+huggingface,UdaraChamidu/Eye-Disease-OCT-Image-Dataset,https://huggingface.co/datasets/UdaraChamidu/Eye-Disease-OCT-Image-Dataset,UdaraChamidu/Eye-Disease-OCT-Image-Dataset,eye disease
+huggingface,UdaraChamidu/Eye-Disease-OCT-Images,https://huggingface.co/datasets/UdaraChamidu/Eye-Disease-OCT-Images,UdaraChamidu/Eye-Disease-OCT-Images,eye disease|eye images
+huggingface,UdaraChamidu/Eye-Disease-Text-Data,https://huggingface.co/datasets/UdaraChamidu/Eye-Disease-Text-Data,UdaraChamidu/Eye-Disease-Text-Data,eye disease
+huggingface,UdaraChamidu/Eye-Disease-images-and-captions,https://huggingface.co/datasets/UdaraChamidu/Eye-Disease-images-and-captions,UdaraChamidu/Eye-Disease-images-and-captions,eye disease|eye images
+huggingface,UdaraChamidu/Eye_Disease_Data,https://huggingface.co/datasets/UdaraChamidu/Eye_Disease_Data,UdaraChamidu/Eye_Disease_Data,eye disease
+huggingface,UdaraChamidu/Eye_Disease_Dataset,https://huggingface.co/datasets/UdaraChamidu/Eye_Disease_Dataset,UdaraChamidu/Eye_Disease_Dataset,eye disease
+huggingface,Wangtwohappy/EgoLife_EyeTracking_EyeGaze,https://huggingface.co/datasets/Wangtwohappy/EgoLife_EyeTracking_EyeGaze,Wangtwohappy/EgoLife_EyeTracking_EyeGaze,eye gaze
+huggingface,WhoCares10/RetinaFundus,https://huggingface.co/datasets/WhoCares10/RetinaFundus,WhoCares10/RetinaFundus,retina
+huggingface,YImeeee/Fundus,https://huggingface.co/datasets/YImeeee/Fundus,YImeeee/Fundus,fundus
+huggingface,YYYolanda/Glaucoma,https://huggingface.co/datasets/YYYolanda/Glaucoma,YYYolanda/Glaucoma,glaucoma
+huggingface,Yacong/eye-gaze-dataset-test,https://huggingface.co/datasets/Yacong/eye-gaze-dataset-test,Yacong/eye-gaze-dataset-test,eye gaze
+huggingface,Yugant-S/Fundus_CFP,https://huggingface.co/datasets/Yugant-S/Fundus_CFP,Yugant-S/Fundus_CFP,fundus
+huggingface,YukunZhou/MICCAI_FLARE_diabetic_retinopathy,https://huggingface.co/datasets/YukunZhou/MICCAI_FLARE_diabetic_retinopathy,YukunZhou/MICCAI_FLARE_diabetic_retinopathy,diabetic retinopathy|retinopathy
+huggingface,YukunZhou/MICCAI_FLARE_glaucoma,https://huggingface.co/datasets/YukunZhou/MICCAI_FLARE_glaucoma,YukunZhou/MICCAI_FLARE_glaucoma,glaucoma
+huggingface,ZYXue/Diabetic_Retinopathy,https://huggingface.co/datasets/ZYXue/Diabetic_Retinopathy,ZYXue/Diabetic_Retinopathy,diabetic retinopathy|retinopathy
+huggingface,Zomba/CHASE_DB1-retinal-dataset,https://huggingface.co/datasets/Zomba/CHASE_DB1-retinal-dataset,Zomba/CHASE_DB1-retinal-dataset,retina|retinal
+huggingface,Zomba/DRIVE-digital-retinal-images-for-vessel-extraction,https://huggingface.co/datasets/Zomba/DRIVE-digital-retinal-images-for-vessel-extraction,Zomba/DRIVE-digital-retinal-images-for-vessel-extraction,retina|retinal
+huggingface,Zomba/HRF-high-resolution-fundus,https://huggingface.co/datasets/Zomba/HRF-high-resolution-fundus,Zomba/HRF-high-resolution-fundus,fundus
+huggingface,Zomba/STARE-structured-analysis-of-the-retina,https://huggingface.co/datasets/Zomba/STARE-structured-analysis-of-the-retina,Zomba/STARE-structured-analysis-of-the-retina,retina
+huggingface,Zsy04/Eye-Agent-Synthetic-Retinal,https://huggingface.co/datasets/Zsy04/Eye-Agent-Synthetic-Retinal,Zsy04/Eye-Agent-Synthetic-Retinal,retina|retinal
+huggingface,Zsy04/Eye-Agent-Synthetic-Retinal-B2,https://huggingface.co/datasets/Zsy04/Eye-Agent-Synthetic-Retinal-B2,Zsy04/Eye-Agent-Synthetic-Retinal-B2,retina|retinal
+huggingface,abirT/combined_ophthalmology_dataset,https://huggingface.co/datasets/abirT/combined_ophthalmology_dataset,abirT/combined_ophthalmology_dataset,ophthalmology
+huggingface,abirT/combined_ophthalmology_evaluation_dataset,https://huggingface.co/datasets/abirT/combined_ophthalmology_evaluation_dataset,abirT/combined_ophthalmology_evaluation_dataset,ophthalmology
+huggingface,abirT/combined_ophthalmology_test_dataset,https://huggingface.co/datasets/abirT/combined_ophthalmology_test_dataset,abirT/combined_ophthalmology_test_dataset,ophthalmology
+huggingface,abirT/combined_ophthalmology_validation_dataset,https://huggingface.co/datasets/abirT/combined_ophthalmology_validation_dataset,abirT/combined_ophthalmology_validation_dataset,ophthalmology
+huggingface,abirT/formatted_combined_ophthalmology_dataset,https://huggingface.co/datasets/abirT/formatted_combined_ophthalmology_dataset,abirT/formatted_combined_ophthalmology_dataset,ophthalmology
+huggingface,abirT/ophthalmology_dataset,https://huggingface.co/datasets/abirT/ophthalmology_dataset,abirT/ophthalmology_dataset,ophthalmology
+huggingface,abirT/ophthalmology_validation_dataset,https://huggingface.co/datasets/abirT/ophthalmology_validation_dataset,abirT/ophthalmology_validation_dataset,ophthalmology
+huggingface,abirT/ophthalmologydataset,https://huggingface.co/datasets/abirT/ophthalmologydataset,abirT/ophthalmologydataset,ophthalmology
+huggingface,abirT/ophthalmologyevaluation_dataset,https://huggingface.co/datasets/abirT/ophthalmologyevaluation_dataset,abirT/ophthalmologyevaluation_dataset,ophthalmology
+huggingface,aditya11997/retinal_oct_analysis2,https://huggingface.co/datasets/aditya11997/retinal_oct_analysis2,aditya11997/retinal_oct_analysis2,retina|retinal|retinal OCT
+huggingface,adityx23/colored_octagon_stacking_right_arm,https://huggingface.co/datasets/adityx23/colored_octagon_stacking_right_arm,adityx23/colored_octagon_stacking_right_arm,OCTA
+huggingface,arkozaini/diabetic-retinopathy-multimodal-progression-africa,https://huggingface.co/datasets/arkozaini/diabetic-retinopathy-multimodal-progression-africa,arkozaini/diabetic-retinopathy-multimodal-progression-africa,diabetic retinopathy|retinopathy
+huggingface,armin3731/phd-dataset-retina-mask,https://huggingface.co/datasets/armin3731/phd-dataset-retina-mask,armin3731/phd-dataset-retina-mask,retina
+huggingface,baskaranv/retinal,https://huggingface.co/datasets/baskaranv/retinal,baskaranv/retinal,retina|retinal
+huggingface,best6666/fundus-transfer-bundle,https://huggingface.co/datasets/best6666/fundus-transfer-bundle,best6666/fundus-transfer-bundle,fundus
+huggingface,bramtoula/vtab_retinopathy,https://huggingface.co/datasets/bramtoula/vtab_retinopathy,bramtoula/vtab_retinopathy,retinopathy
+huggingface,bwittmann/syn-cerebral-octa-seg,https://huggingface.co/datasets/bwittmann/syn-cerebral-octa-seg,bwittmann/syn-cerebral-octa-seg,OCTA
+huggingface,chlee-tabin/retina-scrnaseq-data,https://huggingface.co/datasets/chlee-tabin/retina-scrnaseq-data,chlee-tabin/retina-scrnaseq-data,retina
+huggingface,clip-benchmark/wds_vtab-diabetic_retinopathy,https://huggingface.co/datasets/clip-benchmark/wds_vtab-diabetic_retinopathy,clip-benchmark/wds_vtab-diabetic_retinopathy,diabetic retinopathy|retinopathy
+huggingface,colabfit/Halide_Double_Perovskite_Octahedral_Tilting,https://huggingface.co/datasets/colabfit/Halide_Double_Perovskite_Octahedral_Tilting,colabfit/Halide_Double_Perovskite_Octahedral_Tilting,OCTA
+huggingface,danjacobellis/retinamnist_224,https://huggingface.co/datasets/danjacobellis/retinamnist_224,danjacobellis/retinamnist_224,retina
+huggingface,davidm770/corneal,https://huggingface.co/datasets/davidm770/corneal,davidm770/corneal,cornea
+huggingface,dawahealth/anaemia-conjunctival,https://huggingface.co/datasets/dawahealth/anaemia-conjunctival,dawahealth/anaemia-conjunctival,conjunctiva
+huggingface,dengzhe-hou/tb-science-frp-ocular-correction,https://huggingface.co/datasets/dengzhe-hou/tb-science-frp-ocular-correction,dengzhe-hou/tb-science-frp-ocular-correction,ocular
+huggingface,dhan04/Diabetic_Retinopathy,https://huggingface.co/datasets/dhan04/Diabetic_Retinopathy,dhan04/Diabetic_Retinopathy,diabetic retinopathy|retinopathy
+huggingface,ekacare/OCT_And_Fundus_Glaucoma_Dataset,https://huggingface.co/datasets/ekacare/OCT_And_Fundus_Glaucoma_Dataset,ekacare/OCT_And_Fundus_Glaucoma_Dataset,OCTA|fundus|glaucoma
+huggingface,electricsheepafrica/cataract-surgical-coverage-of-adults-aged-50-and-overby-sex-for-african-countries,https://huggingface.co/datasets/electricsheepafrica/cataract-surgical-coverage-of-adults-aged-50-and-overby-sex-for-african-countries,electricsheepafrica/cataract-surgical-coverage-of-adults-aged-50-and-overby-sex-for-african-countries,cataract
+huggingface,electricsheepafrica/effective-cataract-surgical-coverage-of-adults-age-for-african-countries,https://huggingface.co/datasets/electricsheepafrica/effective-cataract-surgical-coverage-of-adults-age-for-african-countries,electricsheepafrica/effective-cataract-surgical-coverage-of-adults-age-for-african-countries,cataract
+huggingface,electricsheepafrica/effective-cataract-surgical-coverage-of-adults-aged-50-and-overby-sex-for-african-countries,https://huggingface.co/datasets/electricsheepafrica/effective-cataract-surgical-coverage-of-adults-aged-50-and-overby-sex-for-african-countries,electricsheepafrica/effective-cataract-surgical-coverage-of-adults-aged-50-and-overby-sex-for-african-countries,cataract
+huggingface,emgena/vlm_retina_coordinate_drift_healer_teaser,https://huggingface.co/datasets/emgena/vlm_retina_coordinate_drift_healer_teaser,emgena/vlm_retina_coordinate_drift_healer_teaser,retina
+huggingface,fernandodhg/Fundus_images,https://huggingface.co/datasets/fernandodhg/Fundus_images,fernandodhg/Fundus_images,fundus
+huggingface,fernandodhg/Retinopathy_0,https://huggingface.co/datasets/fernandodhg/Retinopathy_0,fernandodhg/Retinopathy_0,retinopathy
+huggingface,fernandodhg/Retinopathy_1,https://huggingface.co/datasets/fernandodhg/Retinopathy_1,fernandodhg/Retinopathy_1,retinopathy
+huggingface,fernandodhg/Retinopathy_2,https://huggingface.co/datasets/fernandodhg/Retinopathy_2,fernandodhg/Retinopathy_2,retinopathy
+huggingface,fernandodhg/Retinopathy_3,https://huggingface.co/datasets/fernandodhg/Retinopathy_3,fernandodhg/Retinopathy_3,retinopathy
+huggingface,fernandodhg/Retinopathy_4,https://huggingface.co/datasets/fernandodhg/Retinopathy_4,fernandodhg/Retinopathy_4,retinopathy
+huggingface,fikrifaizz/retinal-disease-dataset,https://huggingface.co/datasets/fikrifaizz/retinal-disease-dataset,fikrifaizz/retinal-disease-dataset,retina|retinal
+huggingface,ftrct66/h8dsft_P1G3_Fitri_Octaviani,https://huggingface.co/datasets/ftrct66/h8dsft_P1G3_Fitri_Octaviani,ftrct66/h8dsft_P1G3_Fitri_Octaviani,OCTA
+huggingface,fundusnap/fundusnap-fundustalk-v1-chatsft-11k,https://huggingface.co/datasets/fundusnap/fundusnap-fundustalk-v1-chatsft-11k,fundusnap/fundusnap-fundustalk-v1-chatsft-11k,fundus
+huggingface,fw407/vtab-1k_retinopathy,https://huggingface.co/datasets/fw407/vtab-1k_retinopathy,fw407/vtab-1k_retinopathy,retinopathy
+huggingface,haideraltahan/wds_diabetic_retinopathy,https://huggingface.co/datasets/haideraltahan/wds_diabetic_retinopathy,haideraltahan/wds_diabetic_retinopathy,diabetic retinopathy|retinopathy
+huggingface,harvardairobotics/Fundus-CoT,https://huggingface.co/datasets/harvardairobotics/Fundus-CoT,harvardairobotics/Fundus-CoT,fundus
+huggingface,harvardairobotics/Fundus2RNFLT,https://huggingface.co/datasets/harvardairobotics/Fundus2RNFLT,harvardairobotics/Fundus2RNFLT,fundus
+huggingface,harvardairobotics/Fundus2RNFLTNorm,https://huggingface.co/datasets/harvardairobotics/Fundus2RNFLTNorm,harvardairobotics/Fundus2RNFLTNorm,fundus
+huggingface,healthcare-biomedical-ai/Neuro-Ophthalmology-Clinical-Case-Consistency-Evaluation-Benchmark,https://huggingface.co/datasets/healthcare-biomedical-ai/Neuro-Ophthalmology-Clinical-Case-Consistency-Evaluation-Benchmark,healthcare-biomedical-ai/Neuro-Ophthalmology-Clinical-Case-Consistency-Evaluation-Benchmark,ophthalmology
+huggingface,healthcare-biomedical-ai/Neuro-Ophthalmology-Lesion-Localization-Consistency-Validation-Benchmark-Dataset,https://huggingface.co/datasets/healthcare-biomedical-ai/Neuro-Ophthalmology-Lesion-Localization-Consistency-Validation-Benchmark-Dataset,healthcare-biomedical-ai/Neuro-Ophthalmology-Lesion-Localization-Consistency-Validation-Benchmark-Dataset,ophthalmology
+huggingface,healthcare-biomedical-ai/Retinal-Finding-and-Diagnosis-Consistency-Evaluation-Dataset,https://huggingface.co/datasets/healthcare-biomedical-ai/Retinal-Finding-and-Diagnosis-Consistency-Evaluation-Dataset,healthcare-biomedical-ai/Retinal-Finding-and-Diagnosis-Consistency-Evaluation-Dataset,retina|retinal
+huggingface,hudasay/Fundus_CFP,https://huggingface.co/datasets/hudasay/Fundus_CFP,hudasay/Fundus_CFP,fundus
+huggingface,hx03-info/Kaggle-glacoma_Fundus_Scanes_Sorted,https://huggingface.co/datasets/hx03-info/Kaggle-glacoma_Fundus_Scanes_Sorted,hx03-info/Kaggle-glacoma_Fundus_Scanes_Sorted,fundus
+huggingface,iict/QazGo_Glaucoma,https://huggingface.co/datasets/iict/QazGo_Glaucoma,iict/QazGo_Glaucoma,glaucoma
+huggingface,introvoyz041/Cataract-1k,https://huggingface.co/datasets/introvoyz041/Cataract-1k,introvoyz041/Cataract-1k,cataract
+huggingface,introvoyz041/Fundus2Video,https://huggingface.co/datasets/introvoyz041/Fundus2Video,introvoyz041/Fundus2Video,fundus
+huggingface,introvoyz041/MICCAI2021_Cataract_semantic_segmentation,https://huggingface.co/datasets/introvoyz041/MICCAI2021_Cataract_semantic_segmentation,introvoyz041/MICCAI2021_Cataract_semantic_segmentation,cataract
+huggingface,introvoyz041/OCTA-Net-OCTA-Vessel-Segmentation-Network,https://huggingface.co/datasets/introvoyz041/OCTA-Net-OCTA-Vessel-Segmentation-Network,introvoyz041/OCTA-Net-OCTA-Vessel-Segmentation-Network,OCTA
+huggingface,jafermarq/retinamnist,https://huggingface.co/datasets/jafermarq/retinamnist,jafermarq/retinamnist,retina
+huggingface,jayalakshmii0811/retina-images-dataset,https://huggingface.co/datasets/jayalakshmii0811/retina-images-dataset,jayalakshmii0811/retina-images-dataset,retina
+huggingface,jayavibhav/fundus_VLM,https://huggingface.co/datasets/jayavibhav/fundus_VLM,jayavibhav/fundus_VLM,fundus
+huggingface,jhkim07/Ophthalmology-PubMed-Corpus,https://huggingface.co/datasets/jhkim07/Ophthalmology-PubMed-Corpus,jhkim07/Ophthalmology-PubMed-Corpus,ophthalmology
+huggingface,jonathanjthomas/diabetic-retinopathy-dataset,https://huggingface.co/datasets/jonathanjthomas/diabetic-retinopathy-dataset,jonathanjthomas/diabetic-retinopathy-dataset,diabetic retinopathy|retinopathy
+huggingface,kapong/mtl-retinal,https://huggingface.co/datasets/kapong/mtl-retinal,kapong/mtl-retinal,retina|retinal
+huggingface,katie312/fundus,https://huggingface.co/datasets/katie312/fundus,katie312/fundus,fundus
+huggingface,kazuhasasd/eye_disease,https://huggingface.co/datasets/kazuhasasd/eye_disease,kazuhasasd/eye_disease,eye disease
+huggingface,ksanjeev284/octane,https://huggingface.co/datasets/ksanjeev284/octane,ksanjeev284/octane,OCTA
+huggingface,kush1434/awg_retina_tomography_ui,https://huggingface.co/datasets/kush1434/awg_retina_tomography_ui,kush1434/awg_retina_tomography_ui,retina
+huggingface,lackOfImagination/eye-gaze-rgb-dataset,https://huggingface.co/datasets/lackOfImagination/eye-gaze-rgb-dataset,lackOfImagination/eye-gaze-rgb-dataset,eye gaze
+huggingface,le-dang1haha/FundusShift,https://huggingface.co/datasets/le-dang1haha/FundusShift,le-dang1haha/FundusShift,fundus
+huggingface,le-dang1haha/FundusTransit,https://huggingface.co/datasets/le-dang1haha/FundusTransit,le-dang1haha/FundusTransit,fundus
+huggingface,linci-retina/retina-project-complete,https://huggingface.co/datasets/linci-retina/retina-project-complete,linci-retina/retina-project-complete,retina
+huggingface,liuganghuggingface/moldata-octant_cyp_inhibition_reactivity,https://huggingface.co/datasets/liuganghuggingface/moldata-octant_cyp_inhibition_reactivity,liuganghuggingface/moldata-octant_cyp_inhibition_reactivity,OCTA
+huggingface,lixiangcog/AngioWorld-OCTA,https://huggingface.co/datasets/lixiangcog/AngioWorld-OCTA,lixiangcog/AngioWorld-OCTA,OCTA
+huggingface,longevity-db/human-cornea-snRNAseq,https://huggingface.co/datasets/longevity-db/human-cornea-snRNAseq,longevity-db/human-cornea-snRNAseq,cornea
+huggingface,lxirich/MM-Retinal-Reason,https://huggingface.co/datasets/lxirich/MM-Retinal-Reason,lxirich/MM-Retinal-Reason,retina|retinal
+huggingface,macular/diabetic-retinopathy-grading-africa,https://huggingface.co/datasets/macular/diabetic-retinopathy-grading-africa,macular/diabetic-retinopathy-grading-africa,diabetic retinopathy|macular|retinopathy
+huggingface,macular/diabetic-retinopathy-multimodal-progression-africa,https://huggingface.co/datasets/macular/diabetic-retinopathy-multimodal-progression-africa,macular/diabetic-retinopathy-multimodal-progression-africa,diabetic retinopathy|macular|retinopathy
+huggingface,macular/diabetic-retinopathy-screening-benchmark-africa,https://huggingface.co/datasets/macular/diabetic-retinopathy-screening-benchmark-africa,macular/diabetic-retinopathy-screening-benchmark-africa,diabetic retinopathy|macular|retinopathy
+huggingface,mehti/LMOD-Cataract-1K,https://huggingface.co/datasets/mehti/LMOD-Cataract-1K,mehti/LMOD-Cataract-1K,cataract
+huggingface,mehti/LMOD-Cataract-1K-surgical-analysis-cot,https://huggingface.co/datasets/mehti/LMOD-Cataract-1K-surgical-analysis-cot,mehti/LMOD-Cataract-1K-surgical-analysis-cot,cataract
+huggingface,mickyhimself/cataract101-vljepa-1k,https://huggingface.co/datasets/mickyhimself/cataract101-vljepa-1k,mickyhimself/cataract101-vljepa-1k,cataract
+huggingface,mihai9909/Age-related-Macular-Degeneration-NL2SPARQL,https://huggingface.co/datasets/mihai9909/Age-related-Macular-Degeneration-NL2SPARQL,mihai9909/Age-related-Macular-Degeneration-NL2SPARQL,macular
+huggingface,ming0100/cataract1K_InSegCat,https://huggingface.co/datasets/ming0100/cataract1K_InSegCat,ming0100/cataract1K_InSegCat,cataract
+huggingface,mmzinn12/cropped-retina,https://huggingface.co/datasets/mmzinn12/cropped-retina,mmzinn12/cropped-retina,retina
+huggingface,moondream/glaucoma-detection,https://huggingface.co/datasets/moondream/glaucoma-detection,moondream/glaucoma-detection,glaucoma
+huggingface,multabench/core-img-cls-glaucoma-smdg,https://huggingface.co/datasets/multabench/core-img-cls-glaucoma-smdg,multabench/core-img-cls-glaucoma-smdg,glaucoma
+huggingface,nks9/NKS_EYE_DISEASE_CLASSIFICATION,https://huggingface.co/datasets/nks9/NKS_EYE_DISEASE_CLASSIFICATION,nks9/NKS_EYE_DISEASE_CLASSIFICATION,eye disease
+huggingface,nlm-dir/OcularChat-VQA,https://huggingface.co/datasets/nlm-dir/OcularChat-VQA,nlm-dir/OcularChat-VQA,ocular
+huggingface,nymeriagazedata/eye-gaze-data,https://huggingface.co/datasets/nymeriagazedata/eye-gaze-data,nymeriagazedata/eye-gaze-data,eye gaze
+huggingface,octa-cba/codigo_procesal_laboral,https://huggingface.co/datasets/octa-cba/codigo_procesal_laboral,octa-cba/codigo_procesal_laboral,OCTA
+huggingface,octa-cba/codigo_procesal_laboral_etiquetas1,https://huggingface.co/datasets/octa-cba/codigo_procesal_laboral_etiquetas1,octa-cba/codigo_procesal_laboral_etiquetas1,OCTA
+huggingface,octa-cba/codigo_procesal_laboral_etiquetas2,https://huggingface.co/datasets/octa-cba/codigo_procesal_laboral_etiquetas2,octa-cba/codigo_procesal_laboral_etiquetas2,OCTA
+huggingface,octa-cba/codigo_procesal_laboral_sin_etiquetas.txt,https://huggingface.co/datasets/octa-cba/codigo_procesal_laboral_sin_etiquetas.txt,octa-cba/codigo_procesal_laboral_sin_etiquetas.txt,OCTA
+huggingface,octa351/steam_db_2026,https://huggingface.co/datasets/octa351/steam_db_2026,octa351/steam_db_2026,OCTA
+huggingface,octadion/jagr-sql,https://huggingface.co/datasets/octadion/jagr-sql,octadion/jagr-sql,OCTA
+huggingface,octadion/pandasai-jagr,https://huggingface.co/datasets/octadion/pandasai-jagr,octadion/pandasai-jagr,OCTA
+huggingface,octanove/mosla,https://huggingface.co/datasets/octanove/mosla,octanove/mosla,OCTA
+huggingface,octava/IVT-1.4.9a-cv-fl-md_idfocus,https://huggingface.co/datasets/octava/IVT-1.4.9a-cv-fl-md_idfocus,octava/IVT-1.4.9a-cv-fl-md_idfocus,OCTA
+huggingface,octava/InaVoCript-1.6,https://huggingface.co/datasets/octava/InaVoCript-1.6,octava/InaVoCript-1.6,OCTA
+huggingface,octava/InaVoCript-2.0,https://huggingface.co/datasets/octava/InaVoCript-2.0,octava/InaVoCript-2.0,OCTA
+huggingface,octava/cv24fork,https://huggingface.co/datasets/octava/cv24fork,octava/cv24fork,OCTA
+huggingface,octava/extracted-id-subbed-video,https://huggingface.co/datasets/octava/extracted-id-subbed-video,octava/extracted-id-subbed-video,OCTA
+huggingface,octava/extracted-id-subbed-video-v2,https://huggingface.co/datasets/octava/extracted-id-subbed-video-v2,octava/extracted-id-subbed-video-v2,OCTA
+huggingface,octava/extracted-id-subbed-video-v3,https://huggingface.co/datasets/octava/extracted-id-subbed-video-v3,octava/extracted-id-subbed-video-v3,OCTA
+huggingface,octava/extracted-id-subbed-video-v3n,https://huggingface.co/datasets/octava/extracted-id-subbed-video-v3n,octava/extracted-id-subbed-video-v3n,OCTA
+huggingface,octava/extracted-id-subbed-video-v4,https://huggingface.co/datasets/octava/extracted-id-subbed-video-v4,octava/extracted-id-subbed-video-v4,OCTA
+huggingface,octava/extracted-id-subbed-video-v4n,https://huggingface.co/datasets/octava/extracted-id-subbed-video-v4n,octava/extracted-id-subbed-video-v4n,OCTA
+huggingface,octava/extracted-untested,https://huggingface.co/datasets/octava/extracted-untested,octava/extracted-untested,OCTA
+huggingface,octava/fork-SIndoDuSC,https://huggingface.co/datasets/octava/fork-SIndoDuSC,octava/fork-SIndoDuSC,OCTA
+huggingface,octava/fork-google-openslr-javanese,https://huggingface.co/datasets/octava/fork-google-openslr-javanese,octava/fork-google-openslr-javanese,OCTA
+huggingface,octava/inavocript-1.5.9,https://huggingface.co/datasets/octava/inavocript-1.5.9,octava/inavocript-1.5.9,OCTA
+huggingface,octava/inavocript-1.5.9-enriched,https://huggingface.co/datasets/octava/inavocript-1.5.9-enriched,octava/inavocript-1.5.9-enriched,OCTA
+huggingface,octava/indonesian-voice-transcription-1.0,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.0,octava/indonesian-voice-transcription-1.0,OCTA
+huggingface,octava/indonesian-voice-transcription-1.1.85,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.1.85,octava/indonesian-voice-transcription-1.1.85,OCTA
+huggingface,octava/indonesian-voice-transcription-1.2.9,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.2.9,octava/indonesian-voice-transcription-1.2.9,OCTA
+huggingface,octava/indonesian-voice-transcription-1.2.9c,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.2.9c,octava/indonesian-voice-transcription-1.2.9c,OCTA
+huggingface,octava/indonesian-voice-transcription-1.3.9c,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.3.9c,octava/indonesian-voice-transcription-1.3.9c,OCTA
+huggingface,octava/indonesian-voice-transcription-1.4.85a,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.4.85a,octava/indonesian-voice-transcription-1.4.85a,OCTA
+huggingface,octava/indonesian-voice-transcription-1.4.9a,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.4.9a,octava/indonesian-voice-transcription-1.4.9a,OCTA
+huggingface,octava/indonesian-voice-transcription-1.4.9a-cv-fl,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.4.9a-cv-fl,octava/indonesian-voice-transcription-1.4.9a-cv-fl,OCTA
+huggingface,octava/indonesian-voice-transcription-1.4.9a-cv-fl-slrjv-md,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.4.9a-cv-fl-slrjv-md,octava/indonesian-voice-transcription-1.4.9a-cv-fl-slrjv-md,OCTA
+huggingface,octava/indonesian-voice-transcription-1.4.9a-r,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.4.9a-r,octava/indonesian-voice-transcription-1.4.9a-r,OCTA
+huggingface,octava/indonesian-voice-transcription-1.4.9a.2,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.4.9a.2,octava/indonesian-voice-transcription-1.4.9a.2,OCTA
+huggingface,octava/indonesian-voice-transcription-1.4.9r,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.4.9r,octava/indonesian-voice-transcription-1.4.9r,OCTA
+huggingface,octava/indonesian-voice-transcription-1.4.9rcv,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.4.9rcv,octava/indonesian-voice-transcription-1.4.9rcv,OCTA
+huggingface,octava/indonesian-voice-transcription-1.5.9a-cv-fl-slrjv-md,https://huggingface.co/datasets/octava/indonesian-voice-transcription-1.5.9a-cv-fl-slrjv-md,octava/indonesian-voice-transcription-1.5.9a-cv-fl-slrjv-md,OCTA
+huggingface,octavebahoun/assistant-fon-backend,https://huggingface.co/datasets/octavebahoun/assistant-fon-backend,octavebahoun/assistant-fon-backend,OCTA
+huggingface,octavian115/dlgenai-nppe-dataset,https://huggingface.co/datasets/octavian115/dlgenai-nppe-dataset,octavian115/dlgenai-nppe-dataset,OCTA
+huggingface,octavio-gutierrez/trainj,https://huggingface.co/datasets/octavio-gutierrez/trainj,octavio-gutierrez/trainj,OCTA
+huggingface,octaviomartinez/spanish-diccionary-lexicon,https://huggingface.co/datasets/octaviomartinez/spanish-diccionary-lexicon,octaviomartinez/spanish-diccionary-lexicon,OCTA
+huggingface,octaviomartinez/trm-chess-data,https://huggingface.co/datasets/octaviomartinez/trm-chess-data,octaviomartinez/trm-chess-data,OCTA
+huggingface,octavius0612/TroveLedger,https://huggingface.co/datasets/octavius0612/TroveLedger,octavius0612/TroveLedger,OCTA
+huggingface,open-retina/nm_marmoset_data,https://huggingface.co/datasets/open-retina/nm_marmoset_data,open-retina/nm_marmoset_data,retina
+huggingface,open-retina/open-retina,https://huggingface.co/datasets/open-retina/open-retina,open-retina/open-retina,retina
+huggingface,open-retina/wn_marmoset_data,https://huggingface.co/datasets/open-retina/wn_marmoset_data,open-retina/wn_marmoset_data,retina
+huggingface,openadmet/Octant_CYP_inhibition_reactivity_blog_release,https://huggingface.co/datasets/openadmet/Octant_CYP_inhibition_reactivity_blog_release,openadmet/Octant_CYP_inhibition_reactivity_blog_release,OCTA
+huggingface,qingy2024/OCTAL-Math-CoT-47k,https://huggingface.co/datasets/qingy2024/OCTAL-Math-CoT-47k,qingy2024/OCTAL-Math-CoT-47k,OCTA
+huggingface,rafiaa/glaucoma_fundus_demo,https://huggingface.co/datasets/rafiaa/glaucoma_fundus_demo,rafiaa/glaucoma_fundus_demo,fundus|glaucoma
+huggingface,ramankamran/retina-age-analysis,https://huggingface.co/datasets/ramankamran/retina-age-analysis,ramankamran/retina-age-analysis,retina
+huggingface,rksys/EYE_DISEASE_CLASSIFICATION,https://huggingface.co/datasets/rksys/EYE_DISEASE_CLASSIFICATION,rksys/EYE_DISEASE_CLASSIFICATION,eye disease
+huggingface,rrunivers/retina-tomato-t1,https://huggingface.co/datasets/rrunivers/retina-tomato-t1,rrunivers/retina-tomato-t1,retina
+huggingface,santideleon/Rec-Gaze-Click-Cursor-Eye-Tracking-Movie-Recommendation-Dataset-for-Carousel-Interfaces,https://huggingface.co/datasets/santideleon/Rec-Gaze-Click-Cursor-Eye-Tracking-Movie-Recommendation-Dataset-for-Carousel-Interfaces,santideleon/Rec-Gaze-Click-Cursor-Eye-Tracking-Movie-Recommendation-Dataset-for-Carousel-Interfaces,eye gaze
+huggingface,satwikapaul/retinaldisease,https://huggingface.co/datasets/satwikapaul/retinaldisease,satwikapaul/retinaldisease,retina|retinal
+huggingface,schaffen49/fundus,https://huggingface.co/datasets/schaffen49/fundus,schaffen49/fundus,fundus
+huggingface,serag-ai/Synthetic-Ophthalmology-Images,https://huggingface.co/datasets/serag-ai/Synthetic-Ophthalmology-Images,serag-ai/Synthetic-Ophthalmology-Images,ophthalmology
+huggingface,shahedm2001/cataract-video-to-report,https://huggingface.co/datasets/shahedm2001/cataract-video-to-report,shahedm2001/cataract-video-to-report,cataract
+huggingface,shahedm2001/cataract_dataset_sft,https://huggingface.co/datasets/shahedm2001/cataract_dataset_sft,shahedm2001/cataract_dataset_sft,cataract
+huggingface,shahedm2001/cataract_surgery_vlm_eval,https://huggingface.co/datasets/shahedm2001/cataract_surgery_vlm_eval,shahedm2001/cataract_surgery_vlm_eval,cataract
+huggingface,shahedm2001/qwen3-vl-2b-cataract-grpo-runs,https://huggingface.co/datasets/shahedm2001/qwen3-vl-2b-cataract-grpo-runs,shahedm2001/qwen3-vl-2b-cataract-grpo-runs,cataract
+huggingface,shifamin/diabetic_retinopathy,https://huggingface.co/datasets/shifamin/diabetic_retinopathy,shifamin/diabetic_retinopathy,diabetic retinopathy|retinopathy
+huggingface,shrinitha23Gandu/Eye-Disease-Detection,https://huggingface.co/datasets/shrinitha23Gandu/Eye-Disease-Detection,shrinitha23Gandu/Eye-Disease-Detection,eye disease
+huggingface,shrinithagandu/eye-disease-detection,https://huggingface.co/datasets/shrinithagandu/eye-disease-detection,shrinithagandu/eye-disease-detection,eye disease
+huggingface,siddpatt/Eye-Disease-Classifier,https://huggingface.co/datasets/siddpatt/Eye-Disease-Classifier,siddpatt/Eye-Disease-Classifier,eye disease
+huggingface,skip113/retina,https://huggingface.co/datasets/skip113/retina,skip113/retina,retina
+huggingface,skpsanjeevi/mlperf-training-retinanet,https://huggingface.co/datasets/skpsanjeevi/mlperf-training-retinanet,skpsanjeevi/mlperf-training-retinanet,retina
+huggingface,smartretina2025/paired_retina,https://huggingface.co/datasets/smartretina2025/paired_retina,smartretina2025/paired_retina,retina
+huggingface,smrndmdude/eye-diseases-dataset,https://huggingface.co/datasets/smrndmdude/eye-diseases-dataset,smrndmdude/eye-diseases-dataset,eye disease
+huggingface,srimad1111/eye-diseases-dataset,https://huggingface.co/datasets/srimad1111/eye-diseases-dataset,srimad1111/eye-diseases-dataset,eye disease
+huggingface,steevelaquitaine/lorenzi-retina-recordings,https://huggingface.co/datasets/steevelaquitaine/lorenzi-retina-recordings,steevelaquitaine/lorenzi-retina-recordings,retina
+huggingface,stolzenp/fundus-93K,https://huggingface.co/datasets/stolzenp/fundus-93K,stolzenp/fundus-93K,fundus
+huggingface,stolzenp/fundus-cleaned-filtered-62K,https://huggingface.co/datasets/stolzenp/fundus-cleaned-filtered-62K,stolzenp/fundus-cleaned-filtered-62K,fundus
+huggingface,tardellirs/pictolex-sclera-transfer,https://huggingface.co/datasets/tardellirs/pictolex-sclera-transfer,tardellirs/pictolex-sclera-transfer,sclera
+huggingface,tensorkelechi/retina-sets,https://huggingface.co/datasets/tensorkelechi/retina-sets,tensorkelechi/retina-sets,retina
+huggingface,toolevalxm/BioMed-Retina-Raw,https://huggingface.co/datasets/toolevalxm/BioMed-Retina-Raw,toolevalxm/BioMed-Retina-Raw,retina
+huggingface,toolevalxm/BioMed-Retina-Synth,https://huggingface.co/datasets/toolevalxm/BioMed-Retina-Synth,toolevalxm/BioMed-Retina-Synth,retina
+huggingface,toolevalxm/RetinalFundus-Dx,https://huggingface.co/datasets/toolevalxm/RetinalFundus-Dx,toolevalxm/RetinalFundus-Dx,retina|retinal
+huggingface,tqhuyen/harvard-oct-glaucoma-128,https://huggingface.co/datasets/tqhuyen/harvard-oct-glaucoma-128,tqhuyen/harvard-oct-glaucoma-128,glaucoma
+huggingface,tqhuyen/harvard-oct-glaucoma-200,https://huggingface.co/datasets/tqhuyen/harvard-oct-glaucoma-200,tqhuyen/harvard-oct-glaucoma-200,glaucoma
+huggingface,tqhuyen/harvard-oct-glaucoma-200-bilateral,https://huggingface.co/datasets/tqhuyen/harvard-oct-glaucoma-200-bilateral,tqhuyen/harvard-oct-glaucoma-200-bilateral,glaucoma
+huggingface,tqhuyen/harvard-oct-glaucoma-200-bilateral-96,https://huggingface.co/datasets/tqhuyen/harvard-oct-glaucoma-200-bilateral-96,tqhuyen/harvard-oct-glaucoma-200-bilateral-96,glaucoma
+huggingface,tqhuyen/harvard-oct-glaucoma-96,https://huggingface.co/datasets/tqhuyen/harvard-oct-glaucoma-96,tqhuyen/harvard-oct-glaucoma-96,glaucoma
+huggingface,usama10/corneal-biomechanical-prediction-model,https://huggingface.co/datasets/usama10/corneal-biomechanical-prediction-model,usama10/corneal-biomechanical-prediction-model,cornea
+huggingface,usama10/retinal-dr-longitudinal,https://huggingface.co/datasets/usama10/retinal-dr-longitudinal,usama10/retinal-dr-longitudinal,retina|retinal
+huggingface,vuha2003/medmcqa-Ophthalmology-responses,https://huggingface.co/datasets/vuha2003/medmcqa-Ophthalmology-responses,vuha2003/medmcqa-Ophthalmology-responses,ophthalmology
+huggingface,woldemerkorios/retina,https://huggingface.co/datasets/woldemerkorios/retina,woldemerkorios/retina,retina
+huggingface,woldemerkorios/retina1,https://huggingface.co/datasets/woldemerkorios/retina1,woldemerkorios/retina1,retina
+huggingface,woldemerkorios/retina_fundus,https://huggingface.co/datasets/woldemerkorios/retina_fundus,woldemerkorios/retina_fundus,fundus|retina
+huggingface,youchengzong/wprf-octa500-3mm,https://huggingface.co/datasets/youchengzong/wprf-octa500-3mm,youchengzong/wprf-octa500-3mm,OCTA
+huggingface,youchengzong/wprf-octa500-6mm,https://huggingface.co/datasets/youchengzong/wprf-octa500-6mm,youchengzong/wprf-octa500-6mm,OCTA
+huggingface,youssefedweqd/Diabetic_Retinopathy_Detection,https://huggingface.co/datasets/youssefedweqd/Diabetic_Retinopathy_Detection,youssefedweqd/Diabetic_Retinopathy_Detection,diabetic retinopathy|retinopathy
+huggingface,youssefedweqd/Diabetic_Retinopathy_Detection_preprocessed,https://huggingface.co/datasets/youssefedweqd/Diabetic_Retinopathy_Detection_preprocessed,youssefedweqd/Diabetic_Retinopathy_Detection_preprocessed,diabetic retinopathy|retinopathy
+huggingface,youssefedweqd/Diabetic_Retinopathy_Detection_preprocessed2,https://huggingface.co/datasets/youssefedweqd/Diabetic_Retinopathy_Detection_preprocessed2,youssefedweqd/Diabetic_Retinopathy_Detection_preprocessed2,diabetic retinopathy|retinopathy
+huggingface,yuuMQ/Retinaface_WiderFaceDataset,https://huggingface.co/datasets/yuuMQ/Retinaface_WiderFaceDataset,yuuMQ/Retinaface_WiderFaceDataset,retina
+huggingface,yuzhench/glaucoma-expert-cot-final,https://huggingface.co/datasets/yuzhench/glaucoma-expert-cot-final,yuzhench/glaucoma-expert-cot-final,glaucoma
+huggingface,yuzhench/glaucoma-expert-cot-raw-1077,https://huggingface.co/datasets/yuzhench/glaucoma-expert-cot-raw-1077,yuzhench/glaucoma-expert-cot-raw-1077,glaucoma
+huggingface,z3n7r4ck3r/Ophthalmology-Corpus-Split,https://huggingface.co/datasets/z3n7r4ck3r/Ophthalmology-Corpus-Split,z3n7r4ck3r/Ophthalmology-Corpus-Split,ophthalmology
+huggingface,z3n7r4ck3r/Ophthalmology-Corpus-Split-2,https://huggingface.co/datasets/z3n7r4ck3r/Ophthalmology-Corpus-Split-2,z3n7r4ck3r/Ophthalmology-Corpus-Split-2,ophthalmology
+huggingface,zhouxzh/retinaface_widerface,https://huggingface.co/datasets/zhouxzh/retinaface_widerface,zhouxzh/retinaface_widerface,retina
+huggingface,ziymeng/MM-Retinal-Reason,https://huggingface.co/datasets/ziymeng/MM-Retinal-Reason,ziymeng/MM-Retinal-Reason,retina|retinal
+huggingface,ztrafas/segmentation-for-cataract-surgery,https://huggingface.co/datasets/ztrafas/segmentation-for-cataract-surgery,ztrafas/segmentation-for-cataract-surgery,cataract
+huggingface,zzzzineun/fundus-report-dataset,https://huggingface.co/datasets/zzzzineun/fundus-report-dataset,zzzzineun/fundus-report-dataset,fundus

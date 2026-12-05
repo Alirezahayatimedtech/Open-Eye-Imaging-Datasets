@@ -1,0 +1,35 @@
+query,pages_read,distinct_results,outcome
+fundus,25,472,end_of_results
+retinal,20,380,end_of_results
+retina,25,480,end_of_results
+ophthalmology,4,45,end_of_results
+ocular,6,93,end_of_results
+macular,12,218,end_of_results
+cornea,2,18,end_of_results
+keratoconus,2,18,end_of_results
+glaucoma,17,314,end_of_results
+retinopathy,32,607,end_of_results
+slit lamp,2,1,end_of_results
+cataract,11,186,end_of_results
+OCTA,5,63,end_of_results
+optic disc,4,51,end_of_results
+meibography,1,0,end_of_results
+gonioscopy,1,0,end_of_results
+iris recognition,4,47,end_of_results
+periocular,2,5,end_of_results
+eye gaze,5,67,end_of_results
+eye images,24,441,end_of_results
+eye ultrasound,1,0,end_of_results
+orbital MRI,1,0,end_of_results
+ocular surgery,2,1,end_of_results
+optical coherence tomography,5,67,end_of_results
+retinal OCT,6,89,end_of_results
+meibomian,2,1,end_of_results
+sclera,2,7,end_of_results
+conjunctiva,2,9,end_of_results
+diabetic retinopathy,24,450,end_of_results
+eye disease,13,233,end_of_results
+retinografia,1,0,end_of_results
+ophthalmic,3,40,end_of_results
+眼底,2,7,end_of_results
+眼科,2,4,end_of_results

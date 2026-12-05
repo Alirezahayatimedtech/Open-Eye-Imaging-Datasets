@@ -14,6 +14,8 @@ One row describes one release or a distinct component. Aliases and mirrors belon
 
 ## Discovery sources
 
+The [coverage audit](discovery/README.md) contains the row-level inventory reconciliation, search exports and screening decisions. The catalog includes image-bearing releases found outside EyeDataHub and corrects source routes and terms when the current provider identifies a change. PAPILA is distributed under GPL 3.0 or later, PALM has a CC0 image archive, and the latest release of the Figshare glaucoma OCT/fundus deposit directs applicants to the authors. [PAPILA](https://figshare.com/articles/dataset/PAPILA/14798004) · [PALM](https://doi.org/10.6084/m9.figshare.21299148.v1) · [Glaucoma OCT and fundus](https://doi.org/10.6084/m9.figshare.32051124.v3)
+
 | Source | Coverage |
 | --- | --- |
 | [EyeDataHub](https://github.com/pooyakhosravi/EyeDataHub) | Pinned ophthalmology seed and provenance for imported records |
@@ -53,4 +55,4 @@ python3 build_catalog.py /tmp/eyedatahub-0.7.0.json
 python3 catalog.py validate
 ```
 
-The builder checks the pinned file's SHA-256, screens the source records, applies additions, validates the result, and replaces the output after writing it successfully. The validator checks required values, URL syntax, count evidence, and duplicate IDs and DOIs.
+The default build writes `datasets.csv` and the filtered `open_access.csv`. The builder checks the pinned file's SHA-256, screens the source records, applies additions and validates records before exporting. The validator checks required values, URL syntax, count evidence, and duplicate IDs and DOIs.

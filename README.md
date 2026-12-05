@@ -1,8 +1,8 @@
 # Open Eye Imaging Datasets
 
-A searchable catalog of **289 eye imaging resources** assembled on **December 4, 2026**. It covers retinal fundus photography, OCT and OCTA, slit-lamp and anterior-segment imaging, corneal topography, gonioscopy, ocular ultrasound, orbital CT and MRI, microscopy, surgical video, and close-up eye images for iris and gaze research. It includes human, animal, and synthetic imaging.
+**[Download the open-access catalog (308 records)](open_access.csv).** Each row identifies a documented self-service route to eye images. **156** also have recorded open licenses for the image files. The [full catalog (396 records)](datasets.csv) includes resources with controlled, on-request, or unresolved access.
 
-The repository contains dataset metadata and links to the original providers. Coverage is a dated snapshot of discoverable releases. The [catalog CSV](datasets.csv) records the provider, access route, file terms, and a source for reported counts where available.
+Coverage includes human, animal, and synthetic eye images across fundus photography, OCT and OCTA, slit-lamp imaging, corneal topography, ultrasound, orbital CT and MRI, microscopy, pathology slides, surgical video, and iris and gaze imaging. The repository stores metadata and links to image providers. The December 2026 audit traced 270 entries from five independent inventories and retained discovery results from DataCite, Kaggle and Hugging Face. **47 inventory entries remain unresolved.** [Coverage and outstanding entries](discovery/README.md)
 
 ## Browse
 
@@ -29,10 +29,10 @@ Repeat a modality or task option to match any of its values. Different filters a
 | `author_contact` | A publication or project page documents a request to the creators. |
 | `unknown` | The image release is documented and the current access requirements are unresolved. |
 
-There are **241 self-service records** across the first three routes. **139** have both a self-service route and a recognized open license recorded for the dataset files. `--open-license` matches file-level CC0, CC BY, CC BY-SA, ODC-BY, Apache, or MIT terms with a source link. Noncommercial, research-only, and custom terms can apply to self-service files. Review `terms_url` for the exact release and components you plan to use.
+The open-access CSV contains the first three access categories. `--open-license` matches file-level CC0, CC BY, CC BY-SA, ODC-BY, Apache, MIT, or GPL terms with a source link. Noncommercial, research-only, and custom terms can apply to self-service files. Review `terms_url` for the exact release and components you plan to use.
 
 Counts retain their reported units, such as images, B-scans, volumes, or participants. Related releases may share images. Use `family_id`, `role`, and `notes` when assessing overlap. [Source and field details](SOURCES.md)
 
 ## Maintain the catalog
 
-`datasets.csv` is generated from the pinned EyeDataHub export and [additions.csv](additions.csv). The source notes document inclusion criteria, attribution, and the rebuild procedure. [Sources and rebuild](SOURCES.md)
+`build_catalog.py` regenerates both catalogs from the pinned EyeDataHub export and [additions.csv](additions.csv). The search commands and discovery logs support repeat audits. [Sources and rebuild](SOURCES.md) · [Discovery results and commands](discovery/README.md)

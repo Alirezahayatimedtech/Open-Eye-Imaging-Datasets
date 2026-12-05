@@ -1,0 +1,12 @@
+doi,decision,evidence_url,reason
+10.6084/m9.figshare.28189571.v1,exclude,https://doi.org/10.6084/m9.figshare.28189571.v1,Provider lists one XLSX of corneal nerve measurements.
+10.5281/zenodo.18905733,exclude,https://doi.org/10.5281/zenodo.18905733,"Annotation masks, COCO data and scripts. Source APTOS photographs are distributed separately."
+10.5281/zenodo.21838047,exclude,https://doi.org/10.5281/zenodo.21838047,"FunPiQ distributes quality annotations. Images must be obtained from EyeQ, BRSET and mBRSET."
+10.5281/zenodo.20651178,hold,https://doi.org/10.5281/zenodo.20651178,The description mentions images. The visible file listing contains only oct_weights.h5.
+10.6084/m9.figshare.33452863.v2,exclude,https://doi.org/10.6084/m9.figshare.33452863.v2,The depositor removed the synthetic image archives from version 2. Only manifests and documentation remain.
+10.17632/29w6jd6tvs.1,exclude,https://doi.org/10.17632/29w6jd6tvs.1,ROPDB version 1 explicitly reports metadata only.
+10.5281/zenodo.14926793,exclude,https://doi.org/10.5281/zenodo.14926793,The only listed ZIP contains code for the FAIR review of AMD datasets.
+10.17632/wddj7bh9p9.1,exclude,https://doi.org/10.17632/wddj7bh9p9.1,Release describes tabular Pentacam biometric and tomography parameters.
+10.17632/c2fjck7ts3.1,exclude,https://doi.org/10.17632/c2fjck7ts3.1,The E23K case-control study releases genotyping and clinical data. No image route established.
+10.6084/m9.figshare.33438577.v2,hold,https://doi.org/10.6084/m9.figshare.33438577.v2,"The AV-RetVasc descriptor refers to 100 images, but the Figshare listing shows one PNG. Full release route unresolved."
+10.5281/zenodo.6379970,exclude,https://doi.org/10.5281/zenodo.6379970,This Zenodo record concerns a soft-drink study. PAPILA is Figshare 14798004.

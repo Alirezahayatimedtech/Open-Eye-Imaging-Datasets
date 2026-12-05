@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
-from catalog import FIELDS, ROOT, read_csv, validate, write_csv
+from catalog import FIELDS, ROOT, SELF_SERVICE, read_csv, validate, write_csv
 
 UPSTREAM_VERSION = "0.7.0"
 UPSTREAM_SHA256 = "14ff7b4b1f97a42f03c711dc3fe6f46cdb81a1ee36de80fc90a42bee467119bb"
@@ -16,6 +16,7 @@ NONIMAGING = {
 }
 EXCLUDED_RECORDS = {
     # These deposits describe imaging but provide measurements, signals, or unrelated images.
+    "corneal_nerve_parkinsons",  # The Figshare release contains a measurements workbook only.
     "asd_eye_tracking", "casia2_as_oct_repeatability", "casia2_keratometric_astigmatism",
     "dryad_bariatric_ophthalmology", "dryad_corneal_biomechanics_prostaglandin",
     "dryad_diabetes_retinal_capillary", "dryad_gca_optic_nerve_dwi",
@@ -144,24 +145,36 @@ def build(upstream_path):
     return result
 
 
+def write_output(rows, path):
+    with NamedTemporaryFile(
+        mode="w", encoding="utf-8", newline="", dir=path.parent, delete=False,
+    ) as handle:
+        temporary = Path(handle.name)
+        try:
+            write_csv(rows, handle)
+            handle.close()
+            temporary.chmod(0o644)
+            temporary.replace(path)
+        finally:
+            temporary.unlink(missing_ok=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("upstream", type=Path, help="pinned EyeDataHub hub/catalog.json")
     parser.add_argument("--output", type=Path, default=ROOT / "datasets.csv")
+    parser.add_argument("--self-service-output", type=Path, help="also export self-service records to this path")
     args = parser.parse_args()
+    subset = args.self_service_output
+    if subset is None and args.output.resolve() == ROOT / "datasets.csv":
+        subset = ROOT / "open_access.csv"
+    if subset is not None and subset.resolve() == args.output.resolve():
+        parser.error("The full catalog and the self-service export need different output paths.")
     try:
         rows = build(args.upstream)
-        with NamedTemporaryFile(
-            mode="w", encoding="utf-8", newline="", dir=args.output.parent, delete=False,
-        ) as handle:
-            temporary = Path(handle.name)
-            try:
-                write_csv(rows, handle)
-                handle.close()
-                temporary.chmod(0o644)
-                temporary.replace(args.output)
-            finally:
-                temporary.unlink(missing_ok=True)
+        write_output(rows, args.output)
+        if subset is not None:
+            write_output((row for row in rows if row["access"] in SELF_SERVICE), subset)
     except (OSError, ValueError) as error:
         parser.exit(1, f"{error}\n")
     print(f"Wrote {len(rows)} records to {args.output}")

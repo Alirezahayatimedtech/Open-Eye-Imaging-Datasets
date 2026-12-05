@@ -19,7 +19,7 @@ FIELDS = (
 )
 SELF_SERVICE = {"direct", "account", "clickthrough"}
 ACCESS = SELF_SERVICE | {"controlled", "author_contact", "unknown"}
-OPEN_LICENSES = {"cc0", "cc-by", "cc-by-sa", "odc-by", "apache", "mit"}
+OPEN_LICENSES = {"cc0", "cc-by", "cc-by-sa", "odc-by", "apache", "mit", "gpl"}
 TERMS_SCOPES = {"dataset_files", "challenge_participation", "mixed_components", "unknown"}
 
 
