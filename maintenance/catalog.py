@@ -9,7 +9,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 FIELDS = (
     "id", "name", "modalities", "tasks", "keywords", "access", "license",
     "license_family", "terms_scope", "source_url", "access_url", "terms_url",

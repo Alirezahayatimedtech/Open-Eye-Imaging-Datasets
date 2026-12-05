@@ -42,17 +42,46 @@ The source sweep uses modality and anatomy terms with `dataset`, `download`, `da
 | `role`, `family_id` | Relationship hints such as current release, derivative, component, or atlas |
 | `provenance`, `source_checked`, `notes` | Upstream source or primary-source addition, date of metadata review, and content or access details |
 
+## Browse
+
+Open [datasets.csv](../datasets.csv) in a spreadsheet, or run these commands with Python 3.10 or newer.
+
+```bash
+python3 maintenance/catalog.py summary
+python3 maintenance/catalog.py search --modality as_oct
+python3 maintenance/catalog.py search glaucoma --modality fundus --task segmentation
+python3 maintenance/catalog.py search --modality oct --modality octa --self-service --open-license --csv
+python3 maintenance/catalog.py show oculo
+```
+
+Repeat a modality or task option to match any of its values. Different filters apply together. `--csv` includes all fields. `summary` lists the modality tokens and counts per route.
+
+## Image access and reuse
+
+| Access value | What the documented route entails |
+| --- | --- |
+| `direct` | The source describes download without signing in. |
+| `account` | The recorded route uses an account or API credentials. |
+| `clickthrough` | The route requires accepting terms before obtaining files. |
+| `controlled` | The route requires manual review, institutional access, or another provider-controlled step. |
+| `author_contact` | A publication or project page documents a request to the creators. |
+| `unknown` | The image release is documented and the current access requirements are unresolved. |
+
+The open-access CSV contains the first three access categories. `--open-license` matches file-level CC0, CC BY, CC BY-SA, ODC-BY, Apache, MIT, or GPL terms with a source link. Noncommercial, research-only, and custom terms can apply to self-service files. Review `terms_url` for the exact release and components you plan to use.
+
+Counts retain their reported units, such as images, B-scans, volumes, or participants. Related releases may share images. Use `family_id`, `role`, and `notes` when assessing overlap.
+
 ## Rebuild and validate
 
-Add records or source corrections to `additions.csv`. A row with an existing ID replaces that upstream row. Include the provider URL and record the access terms that apply to the images. Leave unresolved counts and evidence blank. Keep downloaded archives and credentials outside Git.
+Run the commands below from the repository root. Add records or source corrections to [additions.csv](additions.csv). A row with an existing ID replaces that upstream row. Include the provider URL and record the access terms that apply to the images. Leave unresolved counts and evidence blank. Keep downloaded archives and credentials outside Git.
 
 The rebuild reads a local copy of the exact pinned source export. The published `datasets.csv` is usable offline.
 
 ```bash
 curl -fL -o /tmp/eyedatahub-0.7.0.json \
   https://raw.githubusercontent.com/pooyakhosravi/EyeDataHub/0ce7144459a41e8be255fed7fa62c30416613e6b/hub/catalog.json
-python3 build_catalog.py /tmp/eyedatahub-0.7.0.json
-python3 catalog.py validate
+python3 maintenance/build_catalog.py /tmp/eyedatahub-0.7.0.json
+python3 maintenance/catalog.py validate
 ```
 
 The default build writes `datasets.csv` and the filtered `open_access.csv`. The builder checks the pinned file's SHA-256, screens the source records, applies additions and validates records before exporting. The validator checks required values, URL syntax, count evidence, and duplicate IDs and DOIs.

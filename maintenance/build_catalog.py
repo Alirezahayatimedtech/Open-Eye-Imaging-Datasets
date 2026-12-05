@@ -122,7 +122,7 @@ def convert(source, modalities):
 def build(upstream_path):
     raw = upstream_path.read_bytes()
     if hashlib.sha256(raw).hexdigest() != UPSTREAM_SHA256:
-        raise ValueError("Input does not match the pinned EyeDataHub export. See SOURCES.md.")
+        raise ValueError("Input does not match the pinned EyeDataHub export. See maintenance/SOURCES.md.")
     records = json.loads(raw)["records"]
     rows = {}
     for source in records:
@@ -133,7 +133,7 @@ def build(upstream_path):
         if source["resource_role"] == "annotation_layer" and id_ not in IMAGE_ANNOTATION_RELEASES:
             continue
         rows[id_] = convert(source, modalities)
-    additions = read_csv(ROOT / "additions.csv")
+    additions = read_csv(ROOT / "maintenance" / "additions.csv")
     errors = validate(additions)
     if errors:
         raise ValueError("\n".join(errors))

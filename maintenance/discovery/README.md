@@ -1,6 +1,6 @@
 # Coverage audit
 
-The December 2026 audit compared the catalog with every row in the five inventories below. Each row in the [inventory crosswalk](inventory_crosswalk.csv) identifies the source entry, its cited route, its catalog ID where established, and its disposition. A catalog match can still have restricted access. The [open-access export](../open_access.csv) applies the access filter.
+The December 2026 audit compared the catalog with every row in the five inventories below. Each row in the [inventory crosswalk](inventory_crosswalk.csv) identifies the source entry, its cited route, its catalog ID where established, and its disposition. A catalog match can still have restricted access. The [open-access export](../../open_access.csv) applies the access filter.
 
 | Inventory | Entries | Matched | Related release only | Unresolved |
 | --- | ---: | ---: | ---: | ---: |
@@ -33,9 +33,9 @@ Run these commands from the repository root. Each script uses the Python standar
 
 ```bash
 mkdir -p /tmp/eye-discovery
-python3 discover.py --through 2026-12-04 --output /tmp/eye-discovery/datacite_candidates.csv
-python3 discover_platforms.py kaggle /tmp/eye-discovery
-python3 discover_platforms.py huggingface /tmp/eye-discovery
+python3 maintenance/discover.py --through 2026-12-04 --output /tmp/eye-discovery/datacite_candidates.csv
+python3 maintenance/discover_platforms.py kaggle /tmp/eye-discovery
+python3 maintenance/discover_platforms.py huggingface /tmp/eye-discovery
 ```
 
 The platform command returns a nonzero status if a query ends early. Rerun it with `--resume` and the same output directory to retry those queries. Before promoting a lead, identify the original release and evidence for its image files, check for existing aliases and record the image access route.
